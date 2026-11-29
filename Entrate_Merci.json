@@ -1,5 +1,21 @@
 [
     {
+        "N. DDT":  "260270",
+        "Data":  "24/11/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "838.030000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260313. Conf. REPA 04 220926."
+    },
+    {
+        "N. DDT":  "260269",
+        "Data":  "23/11/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "62.650000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260312. Conf. REPA 04 220311."
+    },
+    {
         "N. DDT":  "260268",
         "Data":  "23/11/2026",
         "Cod. Fornitore":  "F051393",
