@@ -1,11 +1,35 @@
 [
     {
+        "N. DDT":  "260273",
+        "Data":  "25/11/2026",
+        "Cod. Fornitore":  "F001552",
+        "Fornitore":  "GO PACK S.R.L. a socio unico",
+        "Importo":  "375.270000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260309."
+    },
+    {
+        "N. DDT":  "260272",
+        "Data":  "25/11/2026",
+        "Cod. Fornitore":  "F050748",
+        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
+        "Importo":  "2486.730000",
+        "Note":  "CAMPOLEROSE, BELLAVISTA, LA PASTAFROLLA Basato su Ordini d\u0027acquisto 260278. 260301. 260304."
+    },
+    {
         "N. DDT":  "260271",
         "Data":  "25/11/2026",
         "Cod. Fornitore":  "F000826",
         "Fornitore":  "FIMAR s.p.a.",
         "Importo":  "287.480000",
         "Note":  "Basato su Ordini cliente 260409. 260564. 260568. Basato su Ordini d\u0027acquisto 260307."
+    },
+    {
+        "N. DDT":  "260274",
+        "Data":  "24/11/2026",
+        "Cod. Fornitore":  "F000146",
+        "Fornitore":  "NUOVA RICAMBI srl",
+        "Importo":  "152.980000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260300."
     },
     {
         "N. DDT":  "260270",
