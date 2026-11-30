@@ -1,5 +1,32 @@
 [
     {
+        "N. Ordine":  "260314",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F000826",
+        "Fornitore":  "FIMAR s.p.a.",
+        "Data Consegna":  "27/11/2026",
+        "Importo":  "2042.280000",
+        "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
+    },
+    {
+        "N. Ordine":  "260315",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F050748",
+        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
+        "Data Consegna":  "27/11/2026",
+        "Importo":  "1653.340000",
+        "Note":  "ALBANESE Basato su Ordini cliente 260574."
+    },
+    {
+        "N. Ordine":  "260316",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F050733",
+        "Fornitore":  "IDEA S.R.L.",
+        "Data Consegna":  "23/11/2026",
+        "Importo":  "540.900000",
+        "Note":  "Basato su Ordini cliente 260558."
+    },
+    {
         "N. Ordine":  "260311",
         "Data":  "28/11/2026",
         "Cod. Fornitore":  "F000915",
@@ -16,15 +43,6 @@
         "Data Consegna":  "12/11/2025",
         "Importo":  "1903.200000",
         "Note":  "PASTICCERIA TUZIO Basato su Ordini cliente 250856."
-    },
-    {
-        "N. Ordine":  "260309",
-        "Data":  "24/11/2026",
-        "Cod. Fornitore":  "F001552",
-        "Fornitore":  "GO PACK S.R.L. a socio unico",
-        "Data Consegna":  "24/11/2026",
-        "Importo":  "750.500000",
-        "Note":  ""
     },
     {
         "N. Ordine":  "260306",
@@ -54,24 +72,6 @@
         "Note":  "CORRADO MICHELA Basato su Ordini cliente 260560."
     },
     {
-        "N. Ordine":  "260304",
-        "Data":  "20/11/2026",
-        "Cod. Fornitore":  "F050748",
-        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
-        "Data Consegna":  "07/12/2026",
-        "Importo":  "777.020000",
-        "Note":  "LA PASTAFROLLA srl Basato su Ordini cliente 260561."
-    },
-    {
-        "N. Ordine":  "260300",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F000146",
-        "Fornitore":  "NUOVA RICAMBI srl",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "258.440000",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260298",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F051522",
@@ -79,15 +79,6 @@
         "Data Consegna":  "18/12/2026",
         "Importo":  "5022.800000",
         "Note":  "AI CARCONI Basato su Ordini cliente 260541."
-    },
-    {
-        "N. Ordine":  "260301",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F050748",
-        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
-        "Data Consegna":  "10/11/2026",
-        "Importo":  "490.440000",
-        "Note":  "BELLAVISTA Basato su Ordini cliente 260551."
     },
     {
         "N. Ordine":  "260302",
@@ -106,6 +97,15 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "1659.200000",
         "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
+    },
+    {
+        "N. Ordine":  "260317",
+        "Data":  "16/11/2026",
+        "Cod. Fornitore":  "F050748",
+        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
+        "Data Consegna":  "07/12/2026",
+        "Importo":  "3528.120000",
+        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
     },
     {
         "N. Ordine":  "260296",
@@ -142,15 +142,6 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "2152.900000",
         "Note":  "MACELLERIA COSENTINO GUIDOVIA Basato su Ordini cliente 260511."
-    },
-    {
-        "N. Ordine":  "260278",
-        "Data":  "19/10/2026",
-        "Cod. Fornitore":  "F050748",
-        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
-        "Data Consegna":  "05/10/2026",
-        "Importo":  "1439.970000",
-        "Note":  "CAMPOLEROSE Basato su Ordini cliente 260489."
     },
     {
         "N. Ordine":  "260279",
