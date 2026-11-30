@@ -36,15 +36,6 @@
         "Note":  "COPPIA GUIDE E GRIGLIE PER TAVOLI COLDLINE"
     },
     {
-        "N. Ordine":  "260307",
-        "Data":  "23/11/2026",
-        "Cod. Fornitore":  "F000826",
-        "Fornitore":  "FIMAR s.p.a.",
-        "Data Consegna":  "24/08/2026",
-        "Importo":  "668.560000",
-        "Note":  "Basato su Ordini cliente 260409. 260564. 260568."
-    },
-    {
         "N. Ordine":  "260308",
         "Data":  "23/11/2026",
         "Cod. Fornitore":  "F000894",
@@ -153,21 +144,21 @@
         "Note":  "MACELLERIA COSENTINO GUIDOVIA Basato su Ordini cliente 260511."
     },
     {
-        "N. Ordine":  "260279",
-        "Data":  "19/10/2026",
-        "Cod. Fornitore":  "F051055",
-        "Fornitore":  "ARRIS CATERING EQUIPMENT SRL",
-        "Data Consegna":  "05/10/2026",
-        "Importo":  "6783.200000",
-        "Note":  "CAMPOLEROSE Basato su Ordini cliente 260489."
-    },
-    {
         "N. Ordine":  "260278",
         "Data":  "19/10/2026",
         "Cod. Fornitore":  "F050748",
         "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
         "Data Consegna":  "05/10/2026",
         "Importo":  "1439.970000",
+        "Note":  "CAMPOLEROSE Basato su Ordini cliente 260489."
+    },
+    {
+        "N. Ordine":  "260279",
+        "Data":  "19/10/2026",
+        "Cod. Fornitore":  "F051055",
+        "Fornitore":  "ARRIS CATERING EQUIPMENT SRL",
+        "Data Consegna":  "05/10/2026",
+        "Importo":  "6783.200000",
         "Note":  "CAMPOLEROSE Basato su Ordini cliente 260489."
     },
     {
