@@ -56,11 +56,35 @@
         "Note":  "Basato su Ordini d\u0027acquisto 260280. 260297. 260299."
     },
     {
+        "N. DDT":  "260275",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F051393",
+        "Fornitore":  "ARISTARCO S.P.A.",
+        "Importo":  "2185.020000",
+        "Note":  "NERA - bis del PO 260280 (CAMPOLEROSE): articolo della conferma 2026 1 11146 mancante nell\u0027ordine. Basato su Ordini d\u0027acquisto 260318."
+    },
+    {
+        "N. DDT":  "260276",
+        "Data":  "13/11/2026",
+        "Cod. Fornitore":  "F050695",
+        "Fornitore":  "COMENDA ALI GROUP SRL",
+        "Importo":  "158.660000",
+        "Note":  "RICAMBI MARATEA SERVIZI E MAGAZZINO Basato su Ordini d\u0027acquisto 260250."
+    },
+    {
         "N. DDT":  "260266",
         "Data":  "11/11/2026",
         "Cod. Fornitore":  "F000894",
         "Fornitore":  "COLD LINE srl",
         "Importo":  "114.070000",
         "Note":  "PERRETTA SERVICE Basato su Ordini cliente 260544. Offerta Coldline 26/12231. Basato su Ordini d\u0027acquisto 260295."
+    },
+    {
+        "N. DDT":  "260277",
+        "Data":  "03/11/2026",
+        "Cod. Fornitore":  "F000080",
+        "Fornitore":  "GIMAR ITALIA S.r.l.",
+        "Importo":  "2152.900000",
+        "Note":  "MACELLERIA COSENTINO GUIDOVIA Basato su Ordini cliente 260511. Basato su Ordini d\u0027acquisto 260286."
     }
 ]
