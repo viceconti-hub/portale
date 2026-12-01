@@ -1,11 +1,29 @@
 [
     {
+        "N. Ordine":  "260320",
+        "Data":  "01/12/2026",
+        "Cod. Fornitore":  "F051393",
+        "Fornitore":  "ARISTARCO S.P.A.",
+        "Data Consegna":  "01/12/2026",
+        "Importo":  "800.320000",
+        "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI"
+    },
+    {
+        "N. Ordine":  "260319",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "30/11/2026",
+        "Importo":  "385.010000",
+        "Note":  "Basato su Ordini cliente 260566. 260574."
+    },
+    {
         "N. Ordine":  "260314",
         "Data":  "30/11/2026",
         "Cod. Fornitore":  "F000826",
         "Fornitore":  "FIMAR s.p.a.",
         "Data Consegna":  "27/11/2026",
-        "Importo":  "2042.280000",
+        "Importo":  "872.910000",
         "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
     },
     {
@@ -23,7 +41,7 @@
         "Cod. Fornitore":  "F050733",
         "Fornitore":  "IDEA S.R.L.",
         "Data Consegna":  "23/11/2026",
-        "Importo":  "540.900000",
+        "Importo":  "324.520000",
         "Note":  "Basato su Ordini cliente 260558."
     },
     {
@@ -32,7 +50,7 @@
         "Cod. Fornitore":  "F000915",
         "Fornitore":  "DINI ARGEO SRL",
         "Data Consegna":  "28/11/2026",
-        "Importo":  "357.460000",
+        "Importo":  "245.100000",
         "Note":  "ERBORA Basato su Ordini cliente 260576."
     },
     {
@@ -41,7 +59,7 @@
         "Cod. Fornitore":  "F000805",
         "Fornitore":  "SMEG SPA",
         "Data Consegna":  "12/11/2025",
-        "Importo":  "1903.200000",
+        "Importo":  "846.160000",
         "Note":  "PASTICCERIA TUZIO Basato su Ordini cliente 250856."
     },
     {
@@ -124,15 +142,6 @@
         "Data Consegna":  "28/10/2026",
         "Importo":  "143.850000",
         "Note":  "ORDINE WEB SLAYER N. 42946: OSTERIA DELLA ROCCA, ONY E ROBY, MACELLERIA ROTONDARO"
-    },
-    {
-        "N. Ordine":  "260279",
-        "Data":  "19/10/2026",
-        "Cod. Fornitore":  "F051055",
-        "Fornitore":  "ARRIS CATERING EQUIPMENT SRL",
-        "Data Consegna":  "05/10/2026",
-        "Importo":  "6783.200000",
-        "Note":  "CAMPOLEROSE Basato su Ordini cliente 260489."
     },
     {
         "N. Ordine":  "260284",
