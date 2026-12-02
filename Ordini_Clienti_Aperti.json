@@ -10,6 +10,56 @@
         "Note":  "Basato su Offerte di vendita 260597."
     },
     {
+        "N. Ordine":  "260587",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C051198",
+        "Cliente":  "OLIVIERI EMIDIO",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "48.100000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "TAGLIERE POLIETILENE  60X40X3 BIANCO"
+    },
+    {
+        "N. Ordine":  "260588",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C001392",
+        "Cliente":  "LA.MA. SRLCR",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "34.040000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  ""
+    },
+    {
+        "N. Ordine":  "260589",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "CO53023",
+        "Cliente":  "DEL GIUDIGE LUIGI",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "101.460000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  ""
+    },
+    {
+        "N. Ordine":  "260590",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C000835",
+        "Cliente":  "Panificio D\u0027IMPERIO snc",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "37.580000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI"
+    },
+    {
+        "N. Ordine":  "260591",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C001686",
+        "Cliente":  "GRISOLIA DOMENICO",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "182.090000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  ""
+    },
+    {
         "N. Ordine":  "260580",
         "Data":  "01/12/2026",
         "Cod. Cliente":  "C001350",
