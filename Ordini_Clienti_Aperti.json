@@ -1,25 +1,5 @@
 [
     {
-        "N. Ordine":  "260590",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C000835",
-        "Cliente":  "Panificio D\u0027IMPERIO snc",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "37.580000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI"
-    },
-    {
-        "N. Ordine":  "260591",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C001686",
-        "Cliente":  "GRISOLIA DOMENICO",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "182.090000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260586",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C050651",
@@ -56,6 +36,26 @@
         "Cliente":  "DEL GIUDIGE LUIGI",
         "Data Consegna":  "02/12/2026",
         "Importo":  "101.460000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  ""
+    },
+    {
+        "N. Ordine":  "260590",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C000835",
+        "Cliente":  "Panificio D\u0027IMPERIO snc",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "37.580000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI"
+    },
+    {
+        "N. Ordine":  "260591",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C001686",
+        "Cliente":  "GRISOLIA DOMENICO",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "182.090000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  ""
     },
@@ -150,16 +150,6 @@
         "Note":  "DETERGENTE COFFEE CLEAN 900 gr"
     },
     {
-        "N. Ordine":  "260561",
-        "Data":  "17/11/2026",
-        "Cod. Cliente":  "CO53013",
-        "Cliente":  "LA PASTAFROLLA srl",
-        "Data Consegna":  "07/12/2026",
-        "Importo":  "8800.000000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "ATTREZZATURE"
-    },
-    {
         "N. Ordine":  "260560",
         "Data":  "17/11/2026",
         "Cod. Cliente":  "CO52190",
@@ -168,6 +158,16 @@
         "Importo":  "3890.000000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
+    },
+    {
+        "N. Ordine":  "260561",
+        "Data":  "17/11/2026",
+        "Cod. Cliente":  "CO53013",
+        "Cliente":  "LA PASTAFROLLA srl",
+        "Data Consegna":  "07/12/2026",
+        "Importo":  "8800.000000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "ATTREZZATURE"
     },
     {
         "N. Ordine":  "260562",
