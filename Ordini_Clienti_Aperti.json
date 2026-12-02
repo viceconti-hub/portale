@@ -1,35 +1,5 @@
 [
     {
-        "N. Ordine":  "260589",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "CO53023",
-        "Cliente":  "DEL GIUDIGE LUIGI",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "101.460000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
-    },
-    {
-        "N. Ordine":  "260590",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C000835",
-        "Cliente":  "Panificio D\u0027IMPERIO snc",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "37.580000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI"
-    },
-    {
-        "N. Ordine":  "260591",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C001686",
-        "Cliente":  "GRISOLIA DOMENICO",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "182.090000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260586",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C050651",
@@ -56,6 +26,36 @@
         "Cliente":  "LA.MA. SRLCR",
         "Data Consegna":  "02/12/2026",
         "Importo":  "34.040000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  ""
+    },
+    {
+        "N. Ordine":  "260589",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "CO53023",
+        "Cliente":  "DEL GIUDIGE LUIGI",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "101.460000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  ""
+    },
+    {
+        "N. Ordine":  "260590",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C000835",
+        "Cliente":  "Panificio D\u0027IMPERIO snc",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "37.580000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI"
+    },
+    {
+        "N. Ordine":  "260591",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C001686",
+        "Cliente":  "GRISOLIA DOMENICO",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "182.090000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  ""
     },
@@ -360,16 +360,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260207",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "C051270",
-        "Cliente":  "BAR MILLE VOGLIE DI D\u0027ANDREA SALVATORE ANDREA",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "624.550000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
-    },
-    {
         "N. Ordine":  "260206",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "CO52962",
@@ -378,6 +368,16 @@
         "Importo":  "254.850000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "HOTELLERIE"
+    },
+    {
+        "N. Ordine":  "260207",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "C051270",
+        "Cliente":  "BAR MILLE VOGLIE DI D\u0027ANDREA SALVATORE ANDREA",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "624.550000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
     },
     {
         "N. Ordine":  "260192",
