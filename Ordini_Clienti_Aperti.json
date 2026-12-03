@@ -40,16 +40,6 @@
         "Note":  "TAGLIERE POLIETILENE  70X40X3 BIANCO"
     },
     {
-        "N. Ordine":  "260590",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C000835",
-        "Cliente":  "Panificio D\u0027IMPERIO snc",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "37.580000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI"
-    },
-    {
         "N. Ordine":  "260591",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C001686",
@@ -58,16 +48,6 @@
         "Importo":  "182.090000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "COPERCHI"
-    },
-    {
-        "N. Ordine":  "260584",
-        "Data":  "01/12/2026",
-        "Cod. Cliente":  "C000229",
-        "Cliente":  "CENTRAL MARKET SNC DI FORESTIERI G. \u0026 ZACCAGNINO R.",
-        "Data Consegna":  "01/12/2026",
-        "Importo":  "137.250000",
-        "Agente":  "VENDITA DETERSIVI",
-        "Note":  "DETERGENTE ROSSO RATIONAL"
     },
     {
         "N. Ordine":  "260580",
@@ -88,6 +68,16 @@
         "Importo":  "635.670000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF. VERDE) + GUARNIZIONE PORTA SCC, CM 61 DAL 04/2004 + Pastiglia anticalcare per iCombi Pro, iCombi Classic e SelfCookingCenter con Efficient CareControl(CONF. BLU 100+50 PZ) PA"
+    },
+    {
+        "N. Ordine":  "260584",
+        "Data":  "01/12/2026",
+        "Cod. Cliente":  "C000229",
+        "Cliente":  "CENTRAL MARKET SNC DI FORESTIERI G. \u0026 ZACCAGNINO R.",
+        "Data Consegna":  "01/12/2026",
+        "Importo":  "137.250000",
+        "Agente":  "VENDITA DETERSIVI",
+        "Note":  "DETERGENTE ROSSO RATIONAL"
     },
     {
         "N. Ordine":  "260579",
@@ -210,6 +200,16 @@
         "Note":  "SOLUZIONE 2 - REPARTO LAVAGGIO E REPARTO PREPARAZIONE E COTTURA - RIF. CHIAMATA 260161 (SOLUZIONE 1 = OFFERTA 260433) Basato su Offerte di vendita 260434."
     },
     {
+        "N. Ordine":  "260593",
+        "Data":  "02/11/2026",
+        "Cod. Cliente":  "C050749",
+        "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
+        "Data Consegna":  "02/11/2026",
+        "Importo":  "1855.280000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "PLENUM INOX CAPPA 2000X2800 - FATTURA ZINCO 2026 1535/A"
+    },
+    {
         "N. Ordine":  "260534",
         "Data":  "29/10/2026",
         "Cod. Cliente":  "CO52988",
@@ -228,6 +228,16 @@
         "Importo":  "16000.000000",
         "Agente":  "PROGETTAZIONE",
         "Note":  "ATTREZZATURE COMPLETAMENTO FORNITURA Basato su Offerte di vendita 260199."
+    },
+    {
+        "N. Ordine":  "260592",
+        "Data":  "02/10/2026",
+        "Cod. Cliente":  "C050749",
+        "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
+        "Data Consegna":  "02/10/2026",
+        "Importo":  "485.930000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "CANALE ZINCATO 600X600 FLANGIATO - FATTURA ZINCO 2026 1272/A"
     },
     {
         "N. Ordine":  "260460",
@@ -350,16 +360,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260207",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "C051270",
-        "Cliente":  "BAR MILLE VOGLIE DI D\u0027ANDREA SALVATORE ANDREA",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "624.550000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
-    },
-    {
         "N. Ordine":  "260206",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "CO52962",
@@ -368,6 +368,16 @@
         "Importo":  "254.850000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "HOTELLERIE"
+    },
+    {
+        "N. Ordine":  "260207",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "C051270",
+        "Cliente":  "BAR MILLE VOGLIE DI D\u0027ANDREA SALVATORE ANDREA",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "624.550000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
     },
     {
         "N. Ordine":  "260192",
