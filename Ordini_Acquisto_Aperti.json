@@ -9,6 +9,15 @@
         "Note":  "Basato su Ordini cliente 260579. 260580."
     },
     {
+        "N. Ordine":  "260323",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "955.410000",
+        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
+    },
+    {
         "N. Ordine":  "260320",
         "Data":  "01/12/2026",
         "Cod. Fornitore":  "F051393",
