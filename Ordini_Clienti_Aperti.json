@@ -90,16 +90,6 @@
         "Note":  "DETERGENTE ROSSO RATIONAL"
     },
     {
-        "N. Ordine":  "260578",
-        "Data":  "30/11/2026",
-        "Cod. Cliente":  "C001690",
-        "Cliente":  "ONY \u0026 ROBY PAOLINO SRL",
-        "Data Consegna":  "30/11/2026",
-        "Importo":  "416.240000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "BACINELLE INOX Basato su Offerte di vendita 260576."
-    },
-    {
         "N. Ordine":  "260579",
         "Data":  "30/11/2026",
         "Cod. Cliente":  "C001686",
@@ -360,16 +350,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260206",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "CO52962",
-        "Cliente":  "THEMYSCIRA SRL",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "254.850000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "HOTELLERIE"
-    },
-    {
         "N. Ordine":  "260207",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "C051270",
@@ -378,6 +358,16 @@
         "Importo":  "624.550000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
+    },
+    {
+        "N. Ordine":  "260206",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "CO52962",
+        "Cliente":  "THEMYSCIRA SRL",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "254.850000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "HOTELLERIE"
     },
     {
         "N. Ordine":  "260192",
