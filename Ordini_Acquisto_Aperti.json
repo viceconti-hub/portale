@@ -1,14 +1,5 @@
 [
     {
-        "N. Ordine":  "260323",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "955.410000",
-        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
-    },
-    {
         "N. Ordine":  "260324",
         "Data":  "02/12/2026",
         "Cod. Fornitore":  "F000216",
@@ -18,13 +9,13 @@
         "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
     },
     {
-        "N. Ordine":  "260320",
-        "Data":  "01/12/2026",
-        "Cod. Fornitore":  "F051393",
-        "Fornitore":  "ARISTARCO S.P.A.",
-        "Data Consegna":  "01/12/2026",
-        "Importo":  "983.320000",
-        "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI"
+        "N. Ordine":  "260323",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "955.410000",
+        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
     },
     {
         "N. Ordine":  "260321",
@@ -36,13 +27,13 @@
         "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. AUTORIZZO SPEDIZIONE CON CORRIERE SPECIALE PER TRASPORTO DETERGENTE Basato su Ordini cliente 260582."
     },
     {
-        "N. Ordine":  "260319",
-        "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "30/11/2026",
-        "Importo":  "385.010000",
-        "Note":  "Basato su Ordini cliente 260566. 260574."
+        "N. Ordine":  "260320",
+        "Data":  "01/12/2026",
+        "Cod. Fornitore":  "F051393",
+        "Fornitore":  "ARISTARCO S.P.A.",
+        "Data Consegna":  "01/12/2026",
+        "Importo":  "983.320000",
+        "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI"
     },
     {
         "N. Ordine":  "260314",
@@ -61,6 +52,15 @@
         "Data Consegna":  "27/11/2026",
         "Importo":  "1653.340000",
         "Note":  "ALBANESE Basato su Ordini cliente 260574."
+    },
+    {
+        "N. Ordine":  "260319",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "30/11/2026",
+        "Importo":  "385.010000",
+        "Note":  "Basato su Ordini cliente 260566. 260574."
     },
     {
         "N. Ordine":  "260316",
@@ -97,15 +97,6 @@
         "Data Consegna":  "23/11/2026",
         "Importo":  "245.220000",
         "Note":  "COPPIA GUIDE E GRIGLIE PER TAVOLI COLDLINE"
-    },
-    {
-        "N. Ordine":  "260308",
-        "Data":  "23/11/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "24/11/2026",
-        "Importo":  "1707.320000",
-        "Note":  "VAPOUR INTERNATIONAL Basato su Ordini cliente 260567."
     },
     {
         "N. Ordine":  "260305",
@@ -169,15 +160,6 @@
         "Data Consegna":  "28/10/2026",
         "Importo":  "143.850000",
         "Note":  "ORDINE WEB SLAYER N. 42946: OSTERIA DELLA ROCCA, ONY E ROBY, MACELLERIA ROTONDARO"
-    },
-    {
-        "N. Ordine":  "260284",
-        "Data":  "16/10/2026",
-        "Cod. Fornitore":  "F001559",
-        "Fornitore":  "KAREL srl",
-        "Data Consegna":  "16/10/2026",
-        "Importo":  "1628.190000",
-        "Note":  "PIASTRA AD INDUZIONE A 2 ZONE Basato su Ordini cliente 260514 LFS GROUP SRL"
     },
     {
         "N. Ordine":  "260202",
