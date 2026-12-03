@@ -1,14 +1,5 @@
 [
     {
-        "N. Ordine":  "260324",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000216",
-        "Fornitore":  "A.T.A. SRL",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "61.500000",
-        "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
-    },
-    {
         "N. Ordine":  "260323",
         "Data":  "02/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -18,13 +9,13 @@
         "Note":  "AUTORIZZO TRASPORTO SPECIALE"
     },
     {
-        "N. Ordine":  "260321",
-        "Data":  "01/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "01/12/2026",
-        "Importo":  "526.610000",
-        "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. AUTORIZZO SPEDIZIONE CON CORRIERE SPECIALE PER TRASPORTO DETERGENTE Basato su Ordini cliente 260582."
+        "N. Ordine":  "260324",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000216",
+        "Fornitore":  "A.T.A. SRL",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "61.500000",
+        "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
     },
     {
         "N. Ordine":  "260320",
@@ -36,22 +27,13 @@
         "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI"
     },
     {
-        "N. Ordine":  "260319",
-        "Data":  "30/11/2026",
+        "N. Ordine":  "260321",
+        "Data":  "01/12/2026",
         "Cod. Fornitore":  "F000102",
         "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "30/11/2026",
-        "Importo":  "385.010000",
-        "Note":  "Basato su Ordini cliente 260566. 260574."
-    },
-    {
-        "N. Ordine":  "260315",
-        "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F050748",
-        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
-        "Data Consegna":  "27/11/2026",
-        "Importo":  "1653.340000",
-        "Note":  "ALBANESE Basato su Ordini cliente 260574."
+        "Data Consegna":  "01/12/2026",
+        "Importo":  "526.610000",
+        "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. AUTORIZZO SPEDIZIONE CON CORRIERE SPECIALE PER TRASPORTO DETERGENTE Basato su Ordini cliente 260582."
     },
     {
         "N. Ordine":  "260314",
@@ -63,6 +45,15 @@
         "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
     },
     {
+        "N. Ordine":  "260315",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F050748",
+        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
+        "Data Consegna":  "27/11/2026",
+        "Importo":  "1653.340000",
+        "Note":  "ALBANESE Basato su Ordini cliente 260574."
+    },
+    {
         "N. Ordine":  "260316",
         "Data":  "30/11/2026",
         "Cod. Fornitore":  "F050733",
@@ -70,6 +61,15 @@
         "Data Consegna":  "23/11/2026",
         "Importo":  "324.520000",
         "Note":  "Basato su Ordini cliente 260558."
+    },
+    {
+        "N. Ordine":  "260319",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "30/11/2026",
+        "Importo":  "385.010000",
+        "Note":  "Basato su Ordini cliente 260566. 260574."
     },
     {
         "N. Ordine":  "260311",
@@ -117,15 +117,6 @@
         "Note":  "AI CARCONI Basato su Ordini cliente 260541."
     },
     {
-        "N. Ordine":  "260303",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "1659.200000",
-        "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
-    },
-    {
         "N. Ordine":  "260302",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F000894",
@@ -133,6 +124,15 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "4320.370000",
         "Note":  "LA PASTAFROLLA srl Basato su Ordini cliente 260561"
+    },
+    {
+        "N. Ordine":  "260303",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "1659.200000",
+        "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
     },
     {
         "N. Ordine":  "260317",
