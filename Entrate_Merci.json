@@ -8,6 +8,22 @@
         "Note":  "Basato su Ordini cliente 260579. 260580. Basato su Ordini d\u0027acquisto 260322."
     },
     {
+        "N. DDT":  "260283",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F001558",
+        "Fornitore":  "LA MITO srl KLIMAITALIA",
+        "Importo":  "36.600000",
+        "Note":  "DDT SENZA ORDINE D\u0027ACQUISTO - FATTURA 12725/2026"
+    },
+    {
+        "N. DDT":  "260281",
+        "Data":  "27/11/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Importo":  "1707.320000",
+        "Note":  "VAPOUR INTERNATIONAL Basato su Ordini cliente 260567. Basato su Ordini d\u0027acquisto 260308."
+    },
+    {
         "N. DDT":  "260278",
         "Data":  "27/11/2026",
         "Cod. Fornitore":  "F051055",
@@ -54,6 +70,14 @@
         "Fornitore":  "REPA ITALIA SRL",
         "Importo":  "838.030000",
         "Note":  "Basato su Ordini d\u0027acquisto 260313. Conf. REPA 04 220926."
+    },
+    {
+        "N. DDT":  "260284",
+        "Data":  "23/11/2026",
+        "Cod. Fornitore":  "F000865",
+        "Fornitore":  "SAMBONET PADERNO INDUSTRIE S.p.A.",
+        "Importo":  "131.550000",
+        "Note":  "DDT SENZA ORDINE D\u0027ACQUISTO - FATTURA S/0339589"
     },
     {
         "N. DDT":  "260269",
