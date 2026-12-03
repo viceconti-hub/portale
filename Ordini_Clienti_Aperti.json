@@ -25,9 +25,9 @@
         "Cod. Cliente":  "C001392",
         "Cliente":  "LA.MA. SRLCR",
         "Data Consegna":  "02/12/2026",
-        "Importo":  "34.040000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
+        "Importo":  "40.410000",
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
     },
     {
         "N. Ordine":  "260589",
@@ -35,9 +35,9 @@
         "Cod. Cliente":  "CO53023",
         "Cliente":  "DEL GIUDIGE LUIGI",
         "Data Consegna":  "02/12/2026",
-        "Importo":  "101.460000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
+        "Importo":  "60.000000",
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "TAGLIERE POLIETILENE  70X40X3 BIANCO"
     },
     {
         "N. Ordine":  "260590",
@@ -46,7 +46,7 @@
         "Cliente":  "Panificio D\u0027IMPERIO snc",
         "Data Consegna":  "02/12/2026",
         "Importo":  "37.580000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA HOTELLERIE",
         "Note":  "COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI"
     },
     {
@@ -56,8 +56,8 @@
         "Cliente":  "GRISOLIA DOMENICO",
         "Data Consegna":  "02/12/2026",
         "Importo":  "182.090000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "COPERCHI"
     },
     {
         "N. Ordine":  "260580",
