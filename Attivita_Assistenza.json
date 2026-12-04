@@ -1,11 +1,25 @@
 [
     {
+        "N. Attivita":  "7892",
+        "Priorita":  "1",
+        "Utente":  "Gianni",
+        "Data":  "05/12/2026",
+        "Ora Inizio":  "1000",
+        "Ora Fine":  "1100",
+        "Tipo":  "ASSISTENZA",
+        "Cod. Cliente":  "C001084",
+        "Cliente":  "TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA",
+        "Contenuto":  "FORNO CUCINA",
+        "Citta":  "RIVELLO",
+        "Note":  "NON SI FERMA AL RAGGIUNGIMENTO DELLA TEMPERATURA"
+    },
+    {
         "N. Attivita":  "7891",
         "Priorita":  "1",
         "Utente":  "Gianni",
-        "Data":  "04/12/2026",
-        "Ora Inizio":  "1327",
-        "Ora Fine":  "1427",
+        "Data":  "05/12/2026",
+        "Ora Inizio":  "1100",
+        "Ora Fine":  "1200",
         "Tipo":  "ASSISTENZA",
         "Cod. Cliente":  "CO52754",
         "Cliente":  "MICELI PAMELA RISTREETTO",
@@ -70,20 +84,6 @@
         "Note":  ""
     },
     {
-        "N. Attivita":  "7884",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "28/11/2026",
-        "Ora Inizio":  "928",
-        "Ora Fine":  "1028",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C001308",
-        "Cliente":  "SOC. COOP. MARATEA SERVIZI A.R.L.",
-        "Contenuto":  "CUCINA A GAS 4 FUOCHI CON MOBILE, KCAL/H 18.056, CM 88x79 x121 h, MOD. G7F4M.",
-        "Citta":  "MARATEA",
-        "Note":  ""
-    },
-    {
         "N. Attivita":  "7882",
         "Priorita":  "1",
         "Utente":  "Gianni",
@@ -138,20 +138,6 @@
         "Contenuto":  "VETRINA BIBITE STATICA 1ANTA MOD.THIN COOLER BLACK,PORTA BATTENTE VETRO,0+10°C,CON AGITATORE,5 MENSO",
         "Citta":  "LAURIA",
         "Note":  "SOSTITUIRE MOTOVENTILATORE TANGENZIALE"
-    },
-    {
-        "N. Attivita":  "7867",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "18/11/2026",
-        "Ora Inizio":  "830",
-        "Ora Fine":  "930",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C001320",
-        "Cliente":  "HAPPY MOMENTS RESTAURANT \u0026 SERVICE S.R.L.",
-        "Contenuto":  "Lavastoviglie a traino : Prelavaggio - Lavaggio e Risciacquo, Kw 23,74, cm 165x79,5x146H, mod. AC2P.",
-        "Citta":  "LAURIA",
-        "Note":  ""
     },
     {
         "N. Attivita":  "7866",
@@ -689,7 +675,7 @@
         "N. Attivita":  "7460",
         "Priorita":  "2",
         "Utente":  "Gianni",
-        "Data":  "25/11/2026",
+        "Data":  "04/12/2026",
         "Ora Inizio":  "800",
         "Ora Fine":  "900",
         "Tipo":  "ASSISTENZA",
