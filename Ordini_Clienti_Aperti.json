@@ -1,5 +1,15 @@
 [
     {
+        "N. Ordine":  "260588",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C001392",
+        "Cliente":  "LA.MA. SRLCR",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "40.410000",
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
+    },
+    {
         "N. Ordine":  "260586",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C050651",
@@ -18,16 +28,6 @@
         "Importo":  "48.100000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "TAGLIERE POLIETILENE  60X40X3 BIANCO"
-    },
-    {
-        "N. Ordine":  "260588",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C001392",
-        "Cliente":  "LA.MA. SRLCR",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "40.410000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
     },
     {
         "N. Ordine":  "260580",
@@ -110,16 +110,6 @@
         "Note":  "DETERGENTE COFFEE CLEAN 900 gr"
     },
     {
-        "N. Ordine":  "260560",
-        "Data":  "17/11/2026",
-        "Cod. Cliente":  "CO52190",
-        "Cliente":  "CORRADO MICHELA BINARIO 1",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "3890.000000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
-    },
-    {
         "N. Ordine":  "260561",
         "Data":  "17/11/2026",
         "Cod. Cliente":  "CO53013",
@@ -138,6 +128,16 @@
         "Importo":  "-485.320000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
+    },
+    {
+        "N. Ordine":  "260560",
+        "Data":  "17/11/2026",
+        "Cod. Cliente":  "CO52190",
+        "Cliente":  "CORRADO MICHELA BINARIO 1",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "3890.000000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
     },
     {
         "N. Ordine":  "260558",
