@@ -1,11 +1,35 @@
 [
     {
+        "N. DDT":  "260288",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "793.680000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260323. Conf. REPA 04 226487."
+    },
+    {
+        "N. DDT":  "260287",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "526.610000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260321. Conf. REPA 04 225694."
+    },
+    {
         "N. DDT":  "260279",
         "Data":  "02/12/2026",
         "Cod. Fornitore":  "F000027",
         "Fornitore":  "DE LUCA SRL",
         "Importo":  "1683.720000",
         "Note":  "Basato su Ordini cliente 260579. 260580. Basato su Ordini d\u0027acquisto 260322."
+    },
+    {
+        "N. DDT":  "260286",
+        "Data":  "01/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "385.010000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260319. Conf. REPA 04 224690."
     },
     {
         "N. DDT":  "260283",
