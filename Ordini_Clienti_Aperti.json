@@ -1,5 +1,15 @@
 [
     {
+        "N. Ordine":  "260586",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C050651",
+        "Cliente":  "MS NAPOLEONE SRL",
+        "Data Consegna":  "10/02/2027",
+        "Importo":  "22000.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "Basato su Offerte di vendita 260597."
+    },
+    {
         "N. Ordine":  "260587",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C051198",
@@ -18,16 +28,6 @@
         "Importo":  "40.410000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
-    },
-    {
-        "N. Ordine":  "260586",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C050651",
-        "Cliente":  "MS NAPOLEONE SRL",
-        "Data Consegna":  "10/02/2027",
-        "Importo":  "22000.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Basato su Offerte di vendita 260597."
     },
     {
         "N. Ordine":  "260580",
@@ -110,6 +110,16 @@
         "Note":  "DETERGENTE COFFEE CLEAN 900 gr"
     },
     {
+        "N. Ordine":  "260562",
+        "Data":  "17/11/2026",
+        "Cod. Cliente":  "CO52190",
+        "Cliente":  "CORRADO MICHELA BINARIO 1",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "-485.320000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
+    },
+    {
         "N. Ordine":  "260560",
         "Data":  "17/11/2026",
         "Cod. Cliente":  "CO52190",
@@ -128,16 +138,6 @@
         "Importo":  "8800.000000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "ATTREZZATURE"
-    },
-    {
-        "N. Ordine":  "260562",
-        "Data":  "17/11/2026",
-        "Cod. Cliente":  "CO52190",
-        "Cliente":  "CORRADO MICHELA BINARIO 1",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "-485.320000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
     },
     {
         "N. Ordine":  "260558",
