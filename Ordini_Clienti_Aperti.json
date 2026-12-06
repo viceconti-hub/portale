@@ -30,16 +30,6 @@
         "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
     },
     {
-        "N. Ordine":  "260584",
-        "Data":  "01/12/2026",
-        "Cod. Cliente":  "C000229",
-        "Cliente":  "CENTRAL MARKET SNC DI FORESTIERI G. \u0026 ZACCAGNINO R.",
-        "Data Consegna":  "01/12/2026",
-        "Importo":  "137.250000",
-        "Agente":  "VENDITA DETERSIVI",
-        "Note":  "DETERGENTE ROSSO RATIONAL"
-    },
-    {
         "N. Ordine":  "260580",
         "Data":  "01/12/2026",
         "Cod. Cliente":  "C001350",
@@ -58,6 +48,16 @@
         "Importo":  "635.670000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF. VERDE) + GUARNIZIONE PORTA SCC, CM 61 DAL 04/2004 + Pastiglia anticalcare per iCombi Pro, iCombi Classic e SelfCookingCenter con Efficient CareControl(CONF. BLU 100+50 PZ) PA"
+    },
+    {
+        "N. Ordine":  "260584",
+        "Data":  "01/12/2026",
+        "Cod. Cliente":  "C000229",
+        "Cliente":  "CENTRAL MARKET SNC DI FORESTIERI G. \u0026 ZACCAGNINO R.",
+        "Data Consegna":  "01/12/2026",
+        "Importo":  "137.250000",
+        "Agente":  "VENDITA DETERSIVI",
+        "Note":  "DETERGENTE ROSSO RATIONAL"
     },
     {
         "N. Ordine":  "260579",
@@ -110,6 +110,16 @@
         "Note":  "DETERGENTE COFFEE CLEAN 900 gr"
     },
     {
+        "N. Ordine":  "260562",
+        "Data":  "17/11/2026",
+        "Cod. Cliente":  "CO52190",
+        "Cliente":  "CORRADO MICHELA BINARIO 1",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "-485.320000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
+    },
+    {
         "N. Ordine":  "260560",
         "Data":  "17/11/2026",
         "Cod. Cliente":  "CO52190",
@@ -128,16 +138,6 @@
         "Importo":  "8800.000000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "ATTREZZATURE"
-    },
-    {
-        "N. Ordine":  "260562",
-        "Data":  "17/11/2026",
-        "Cod. Cliente":  "CO52190",
-        "Cliente":  "CORRADO MICHELA BINARIO 1",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "-485.320000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
     },
     {
         "N. Ordine":  "260558",
