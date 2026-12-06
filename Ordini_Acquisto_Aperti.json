@@ -27,15 +27,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260323",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "955.410000",
-        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
-    },
-    {
         "N. Ordine":  "260324",
         "Data":  "02/12/2026",
         "Cod. Fornitore":  "F000216",
@@ -43,6 +34,15 @@
         "Data Consegna":  "02/12/2026",
         "Importo":  "61.500000",
         "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
+    },
+    {
+        "N. Ordine":  "260323",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "955.410000",
+        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
     },
     {
         "N. Ordine":  "260320",
@@ -117,15 +117,6 @@
         "Note":  "CORRADO MICHELA Basato su Ordini cliente 260560."
     },
     {
-        "N. Ordine":  "260298",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "18/12/2026",
-        "Importo":  "5022.800000",
-        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
-    },
-    {
         "N. Ordine":  "260303",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F051522",
@@ -142,6 +133,15 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "4320.370000",
         "Note":  "LA PASTAFROLLA srl Basato su Ordini cliente 260561"
+    },
+    {
+        "N. Ordine":  "260298",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "18/12/2026",
+        "Importo":  "5022.800000",
+        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
     },
     {
         "N. Ordine":  "260317",
