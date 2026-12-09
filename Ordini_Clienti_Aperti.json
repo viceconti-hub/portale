@@ -10,16 +10,6 @@
         "Note":  "Basato su Offerte di vendita 260602."
     },
     {
-        "N. Ordine":  "260588",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C001392",
-        "Cliente":  "LA.MA. SRLCR",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "40.410000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
-    },
-    {
         "N. Ordine":  "260586",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C050651",
@@ -38,6 +28,16 @@
         "Importo":  "48.100000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "TAGLIERE POLIETILENE  60X40X3 BIANCO"
+    },
+    {
+        "N. Ordine":  "260588",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C001392",
+        "Cliente":  "LA.MA. SRLCR",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "40.410000",
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
     },
     {
         "N. Ordine":  "260580",
@@ -350,16 +350,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260207",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "C051270",
-        "Cliente":  "BAR MILLE VOGLIE DI D\u0027ANDREA SALVATORE ANDREA",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "624.550000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
-    },
-    {
         "N. Ordine":  "260206",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "CO52962",
@@ -368,6 +358,16 @@
         "Importo":  "254.850000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "HOTELLERIE"
+    },
+    {
+        "N. Ordine":  "260207",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "C051270",
+        "Cliente":  "BAR MILLE VOGLIE DI D\u0027ANDREA SALVATORE ANDREA",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "624.550000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
     },
     {
         "N. Ordine":  "260192",
