@@ -27,15 +27,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260323",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "955.410000",
-        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
-    },
-    {
         "N. Ordine":  "260324",
         "Data":  "02/12/2026",
         "Cod. Fornitore":  "F000216",
@@ -45,6 +36,15 @@
         "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
     },
     {
+        "N. Ordine":  "260323",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "955.410000",
+        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
+    },
+    {
         "N. Ordine":  "260320",
         "Data":  "01/12/2026",
         "Cod. Fornitore":  "F051393",
@@ -52,6 +52,15 @@
         "Data Consegna":  "01/12/2026",
         "Importo":  "983.320000",
         "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI"
+    },
+    {
+        "N. Ordine":  "260316",
+        "Data":  "30/11/2026",
+        "Cod. Fornitore":  "F050733",
+        "Fornitore":  "IDEA S.R.L.",
+        "Data Consegna":  "23/11/2026",
+        "Importo":  "324.520000",
+        "Note":  "Basato su Ordini cliente 260558."
     },
     {
         "N. Ordine":  "260315",
@@ -70,15 +79,6 @@
         "Data Consegna":  "27/11/2026",
         "Importo":  "872.910000",
         "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
-    },
-    {
-        "N. Ordine":  "260316",
-        "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F050733",
-        "Fornitore":  "IDEA S.R.L.",
-        "Data Consegna":  "23/11/2026",
-        "Importo":  "324.520000",
-        "Note":  "Basato su Ordini cliente 260558."
     },
     {
         "N. Ordine":  "260311",
