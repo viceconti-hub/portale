@@ -40,14 +40,14 @@
         "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
     },
     {
-        "N. Ordine":  "260580",
+        "N. Ordine":  "260584",
         "Data":  "01/12/2026",
-        "Cod. Cliente":  "C001350",
-        "Cliente":  "HAPPY CAFE\u0027 SNC di Rossino D. e Saruba S.",
+        "Cod. Cliente":  "C000229",
+        "Cliente":  "CENTRAL MARKET SNC DI FORESTIERI G. \u0026 ZACCAGNINO R.",
         "Data Consegna":  "01/12/2026",
-        "Importo":  "58.850000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "CALICE VINO BIANCO COLLEZIONE VINO CRISTALLINO CL 42,5 H 21,5 Ø CM 8,6"
+        "Importo":  "137.250000",
+        "Agente":  "VENDITA DETERSIVI",
+        "Note":  "DETERGENTE ROSSO RATIONAL"
     },
     {
         "N. Ordine":  "260582",
@@ -58,16 +58,6 @@
         "Importo":  "635.670000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF. VERDE) + GUARNIZIONE PORTA SCC, CM 61 DAL 04/2004 + Pastiglia anticalcare per iCombi Pro, iCombi Classic e SelfCookingCenter con Efficient CareControl(CONF. BLU 100+50 PZ) PA"
-    },
-    {
-        "N. Ordine":  "260584",
-        "Data":  "01/12/2026",
-        "Cod. Cliente":  "C000229",
-        "Cliente":  "CENTRAL MARKET SNC DI FORESTIERI G. \u0026 ZACCAGNINO R.",
-        "Data Consegna":  "01/12/2026",
-        "Importo":  "137.250000",
-        "Agente":  "VENDITA DETERSIVI",
-        "Note":  "DETERGENTE ROSSO RATIONAL"
     },
     {
         "N. Ordine":  "260579",
