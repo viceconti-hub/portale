@@ -210,16 +210,6 @@
         "Note":  "DISPENSER PELLICOLA MOD.W450 KAREL STRUTTURA IN ACCIAIO INOX, RULLI ASTINE IN ALLUMINIO ANODIZZATO"
     },
     {
-        "N. Ordine":  "260489",
-        "Data":  "05/10/2026",
-        "Cod. Cliente":  "C050749",
-        "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
-        "Data Consegna":  "05/10/2026",
-        "Importo":  "16000.000000",
-        "Agente":  "PROGETTAZIONE",
-        "Note":  "ATTREZZATURE COMPLETAMENTO FORNITURA Basato su Offerte di vendita 260199."
-    },
-    {
         "N. Ordine":  "260592",
         "Data":  "02/10/2026",
         "Cod. Cliente":  "C050749",
@@ -350,16 +340,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260206",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "CO52962",
-        "Cliente":  "THEMYSCIRA SRL",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "254.850000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "HOTELLERIE"
-    },
-    {
         "N. Ordine":  "260207",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "C051270",
@@ -368,6 +348,16 @@
         "Importo":  "624.550000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
+    },
+    {
+        "N. Ordine":  "260206",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "CO52962",
+        "Cliente":  "THEMYSCIRA SRL",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "254.850000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "HOTELLERIE"
     },
     {
         "N. Ordine":  "260192",
