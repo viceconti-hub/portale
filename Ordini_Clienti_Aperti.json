@@ -20,16 +20,6 @@
         "Note":  "Basato su Offerte di vendita 260597."
     },
     {
-        "N. Ordine":  "260587",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C051198",
-        "Cliente":  "OLIVIERI EMIDIO",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "48.100000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "TAGLIERE POLIETILENE  60X40X3 BIANCO"
-    },
-    {
         "N. Ordine":  "260588",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C001392",
@@ -68,6 +58,16 @@
         "Importo":  "750.000000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "CALICE VINO ROSSO COLLEZIONE VINO CRISTALLINO CL 53 Basato su Offerte di vendita 260512."
+    },
+    {
+        "N. Ordine":  "260601",
+        "Data":  "30/11/2026",
+        "Cod. Cliente":  "CO51719",
+        "Cliente":  "BELLAVISTA BAR RISTORANTE PIZZERIA di PAPA MICHELA",
+        "Data Consegna":  "30/11/2026",
+        "Importo":  "4000.000000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "I.EY_134879P, I.206121789 - ATTIVITA\u0027 7863 CHIAMATA 260276 Basato su Offerte di vendita 260544."
     },
     {
         "N. Ordine":  "260576",
