@@ -6,8 +6,8 @@
         "Cliente":  "SUPERMERCATO CRAI di FORTE MARIA",
         "Data Consegna":  "14/12/2026",
         "Importo":  "101.260000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
+        "Agente":  "VENDITA ACCESSORI",
+        "Note":  "SIFONI E PILETTE PER LAVELLI"
     },
     {
         "N. Ordine":  "260608",
@@ -16,8 +16,18 @@
         "Cliente":  "I SAPORI DI MARIANNA TRATTORIA E CUCINA D\u0027ASPORTO DI PEZZULLO MARIANNA",
         "Data Consegna":  "14/12/2026",
         "Importo":  "109.800000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Basato su Offerte di vendita 260610."
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "CASSERUOLE Basato su Offerte di vendita 260610."
+    },
+    {
+        "N. Ordine":  "260609",
+        "Data":  "14/12/2026",
+        "Cod. Cliente":  "C001320",
+        "Cliente":  "HAPPY MOMENTS RESTAURANT \u0026 SERVICE S.R.L.",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "285.480000",
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "BICCHIERE ACQUA E CALICE VINO"
     },
     {
         "N. Ordine":  "260606",
@@ -60,16 +70,6 @@
         "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
     },
     {
-        "N. Ordine":  "260582",
-        "Data":  "01/12/2026",
-        "Cod. Cliente":  "CO52487",
-        "Cliente":  "MACELLERIA CESANO NICOLA",
-        "Data Consegna":  "01/12/2026",
-        "Importo":  "635.670000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF. VERDE) + GUARNIZIONE PORTA SCC, CM 61 DAL 04/2004 + Pastiglia anticalcare per iCombi Pro, iCombi Classic e SelfCookingCenter con Efficient CareControl(CONF. BLU 100+50 PZ) PA"
-    },
-    {
         "N. Ordine":  "260601",
         "Data":  "30/11/2026",
         "Cod. Cliente":  "CO51719",
@@ -78,16 +78,6 @@
         "Importo":  "4000.000000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "I.EY_134879P, I.206121789 - ATTIVITA\u0027 7863 CHIAMATA 260276 Basato su Offerte di vendita 260544."
-    },
-    {
-        "N. Ordine":  "260579",
-        "Data":  "30/11/2026",
-        "Cod. Cliente":  "C001686",
-        "Cliente":  "GRISOLIA DOMENICO",
-        "Data Consegna":  "30/11/2026",
-        "Importo":  "750.000000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "CALICE VINO ROSSO COLLEZIONE VINO CRISTALLINO CL 53 Basato su Offerte di vendita 260512."
     },
     {
         "N. Ordine":  "260576",
