@@ -81,13 +81,13 @@
         "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI"
     },
     {
-        "N. Ordine":  "260314",
+        "N. Ordine":  "260316",
         "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F000826",
-        "Fornitore":  "FIMAR s.p.a.",
-        "Data Consegna":  "27/11/2026",
-        "Importo":  "872.910000",
-        "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
+        "Cod. Fornitore":  "F050733",
+        "Fornitore":  "IDEA S.R.L.",
+        "Data Consegna":  "23/11/2026",
+        "Importo":  "324.520000",
+        "Note":  "Basato su Ordini cliente 260558."
     },
     {
         "N. Ordine":  "260315",
@@ -99,13 +99,13 @@
         "Note":  "ALBANESE Basato su Ordini cliente 260574."
     },
     {
-        "N. Ordine":  "260316",
+        "N. Ordine":  "260314",
         "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F050733",
-        "Fornitore":  "IDEA S.R.L.",
-        "Data Consegna":  "23/11/2026",
-        "Importo":  "324.520000",
-        "Note":  "Basato su Ordini cliente 260558."
+        "Cod. Fornitore":  "F000826",
+        "Fornitore":  "FIMAR s.p.a.",
+        "Data Consegna":  "27/11/2026",
+        "Importo":  "872.910000",
+        "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
     },
     {
         "N. Ordine":  "260311",
