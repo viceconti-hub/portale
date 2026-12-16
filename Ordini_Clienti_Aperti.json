@@ -170,16 +170,6 @@
         "Note":  "PLENUM INOX CAPPA 2000X2800 - FATTURA ZINCO 2026 1535/A"
     },
     {
-        "N. Ordine":  "260534",
-        "Data":  "29/10/2026",
-        "Cod. Cliente":  "CO52988",
-        "Cliente":  "PUGLIESE MATTIA",
-        "Data Consegna":  "29/10/2026",
-        "Importo":  "264.460000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "DISPENSER PELLICOLA MOD.W450 KAREL STRUTTURA IN ACCIAIO INOX, RULLI ASTINE IN ALLUMINIO ANODIZZATO"
-    },
-    {
         "N. Ordine":  "260592",
         "Data":  "02/10/2026",
         "Cod. Cliente":  "C050749",
@@ -208,16 +198,6 @@
         "Importo":  "0.000000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "CAPPA A PARETE SNACK SENZA MOTORE COMPLETA DI FILTRI A LABIRINTO PROF.900 3 FILTRI 50X50 CM CAPPA GIA\u0027 FATTURATA ORDINE SOLO PER CONSEGNA"
-    },
-    {
-        "N. Ordine":  "260441",
-        "Data":  "08/09/2026",
-        "Cod. Cliente":  "C000022",
-        "Cliente":  "AGUA LOCA DI D\u0027IMPERIO NICOLA",
-        "Data Consegna":  "08/09/2026",
-        "Importo":  "26.770000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "PORZIONATORE GELATO"
     },
     {
         "N. Ordine":  "260434",
@@ -278,16 +258,6 @@
         "Importo":  "15.470000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "CONTENTIORTI GASTRONORM"
-    },
-    {
-        "N. Ordine":  "260330",
-        "Data":  "28/07/2026",
-        "Cod. Cliente":  "CO52975",
-        "Cliente":  "EUROPAPOLICE SRL",
-        "Data Consegna":  "28/07/2026",
-        "Importo":  "864.690000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "SANIFICATORE DA PAVIMENTO ALL\u0027OZONO MOD. O3 TOWER 28, PRODUZIONE O3 G/H 28, IN ACCIAIO INOX AISI 304, PER AMBIENTI FINO A 360 MQ Basato su Offerte di vendita 260266."
     },
     {
         "N. Ordine":  "260293",
