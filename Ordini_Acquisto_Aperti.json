@@ -1,14 +1,5 @@
 [
     {
-        "N. Ordine":  "260333",
-        "Data":  "15/12/2026",
-        "Cod. Fornitore":  "F051393",
-        "Fornitore":  "ARISTARCO S.P.A.",
-        "Data Consegna":  "15/12/2026",
-        "Importo":  "800.320000",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260332",
         "Data":  "15/12/2026",
         "Cod. Fornitore":  "F001602",
@@ -16,6 +7,24 @@
         "Data Consegna":  "14/12/2026",
         "Importo":  "634.550000",
         "Note":  "Basato su Ordini cliente 260608. 260609. 260612."
+    },
+    {
+        "N. Ordine":  "260333",
+        "Data":  "15/12/2026",
+        "Cod. Fornitore":  "F051393",
+        "Fornitore":  "ARISTARCO S.P.A.",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "1015.040000",
+        "Note":  ""
+    },
+    {
+        "N. Ordine":  "260330",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "257.300000",
+        "Note":  "Guarnizione porta forno QUBI6 DL"
     },
     {
         "N. Ordine":  "260331",
@@ -27,13 +36,13 @@
         "Note":  "Basato su Ordini cliente 260601."
     },
     {
-        "N. Ordine":  "260330",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "257.300000",
-        "Note":  "Guarnizione porta forno QUBI6 DL"
+        "N. Ordine":  "260334",
+        "Data":  "07/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "08/02/2027",
+        "Importo":  "7963.260000",
+        "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
         "N. Ordine":  "260327",
@@ -63,15 +72,6 @@
         "Note":  "Ns. doc. (ORWEB) 8748/WB. Pagamento contrassegno."
     },
     {
-        "N. Ordine":  "260324",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000216",
-        "Fornitore":  "A.T.A. SRL",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "61.500000",
-        "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
-    },
-    {
         "N. Ordine":  "260323",
         "Data":  "02/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -79,6 +79,15 @@
         "Data Consegna":  "02/12/2026",
         "Importo":  "955.410000",
         "Note":  "AUTORIZZO TRASPORTO SPECIALE"
+    },
+    {
+        "N. Ordine":  "260324",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000216",
+        "Fornitore":  "A.T.A. SRL",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "61.500000",
+        "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
     },
     {
         "N. Ordine":  "260316",
@@ -144,15 +153,6 @@
         "Note":  "CORRADO MICHELA Basato su Ordini cliente 260560."
     },
     {
-        "N. Ordine":  "260302",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "4320.370000",
-        "Note":  "LA PASTAFROLLA srl Basato su Ordini cliente 260561"
-    },
-    {
         "N. Ordine":  "260303",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F051522",
@@ -160,6 +160,15 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "1659.200000",
         "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
+    },
+    {
+        "N. Ordine":  "260302",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "4320.370000",
+        "Note":  "LA PASTAFROLLA srl Basato su Ordini cliente 260561"
     },
     {
         "N. Ordine":  "260298",
