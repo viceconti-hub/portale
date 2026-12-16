@@ -1,14 +1,5 @@
 [
     {
-        "N. Ordine":  "260332",
-        "Data":  "15/12/2026",
-        "Cod. Fornitore":  "F001602",
-        "Fornitore":  "MORINI s.r.l.",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "634.550000",
-        "Note":  "Basato su Ordini cliente 260608. 260609. 260612."
-    },
-    {
         "N. Ordine":  "260333",
         "Data":  "15/12/2026",
         "Cod. Fornitore":  "F051393",
@@ -18,13 +9,13 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260330",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "N. Ordine":  "260332",
+        "Data":  "15/12/2026",
+        "Cod. Fornitore":  "F001602",
+        "Fornitore":  "MORINI s.r.l.",
         "Data Consegna":  "14/12/2026",
-        "Importo":  "257.300000",
-        "Note":  "Guarnizione porta forno QUBI6 DL"
+        "Importo":  "634.550000",
+        "Note":  "Basato su Ordini cliente 260608. 260609. 260612."
     },
     {
         "N. Ordine":  "260331",
@@ -34,6 +25,15 @@
         "Data Consegna":  "30/11/2026",
         "Importo":  "6932.040000",
         "Note":  "Basato su Ordini cliente 260601."
+    },
+    {
+        "N. Ordine":  "260330",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "257.300000",
+        "Note":  "Guarnizione porta forno QUBI6 DL"
     },
     {
         "N. Ordine":  "260327",
@@ -63,15 +63,6 @@
         "Note":  "Ns. doc. (ORWEB) 8748/WB. Pagamento contrassegno."
     },
     {
-        "N. Ordine":  "260323",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "02/12/2026",
-        "Importo":  "955.410000",
-        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
-    },
-    {
         "N. Ordine":  "260324",
         "Data":  "02/12/2026",
         "Cod. Fornitore":  "F000216",
@@ -81,13 +72,22 @@
         "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026"
     },
     {
-        "N. Ordine":  "260314",
+        "N. Ordine":  "260323",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "02/12/2026",
+        "Importo":  "955.410000",
+        "Note":  "AUTORIZZO TRASPORTO SPECIALE"
+    },
+    {
+        "N. Ordine":  "260316",
         "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F000826",
-        "Fornitore":  "FIMAR s.p.a.",
-        "Data Consegna":  "27/11/2026",
-        "Importo":  "872.910000",
-        "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
+        "Cod. Fornitore":  "F050733",
+        "Fornitore":  "IDEA S.R.L.",
+        "Data Consegna":  "23/11/2026",
+        "Importo":  "324.520000",
+        "Note":  "Basato su Ordini cliente 260558."
     },
     {
         "N. Ordine":  "260315",
@@ -99,13 +99,13 @@
         "Note":  "ALBANESE Basato su Ordini cliente 260574."
     },
     {
-        "N. Ordine":  "260316",
+        "N. Ordine":  "260314",
         "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F050733",
-        "Fornitore":  "IDEA S.R.L.",
-        "Data Consegna":  "23/11/2026",
-        "Importo":  "324.520000",
-        "Note":  "Basato su Ordini cliente 260558."
+        "Cod. Fornitore":  "F000826",
+        "Fornitore":  "FIMAR s.p.a.",
+        "Data Consegna":  "27/11/2026",
+        "Importo":  "872.910000",
+        "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574."
     },
     {
         "N. Ordine":  "260311",
@@ -144,15 +144,6 @@
         "Note":  "CORRADO MICHELA Basato su Ordini cliente 260560."
     },
     {
-        "N. Ordine":  "260298",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "5022.800000",
-        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
-    },
-    {
         "N. Ordine":  "260302",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F000894",
@@ -169,6 +160,15 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "1659.200000",
         "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
+    },
+    {
+        "N. Ordine":  "260298",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "5022.800000",
+        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
     },
     {
         "N. Ordine":  "260317",
