@@ -1,13 +1,13 @@
 [
     {
-        "N. Ordine":  "260617",
-        "Data":  "16/12/2026",
-        "Cod. Cliente":  "C050749",
-        "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
-        "Data Consegna":  "26/12/2026",
-        "Importo":  "436.220000",
+        "N. Ordine":  "260622",
+        "Data":  "17/12/2026",
+        "Cod. Cliente":  "CO52631",
+        "Cliente":  "ALPACA SRL",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "203.350000",
         "Agente":  "-Nessun addetto vendite-",
-        "Note":  "TUBAZIONE FLANGIATA 600X600: CURVA 90° E TERMINALE A BECCO - CONFERMA ZINCO 188 DEL 16/12/2026"
+        "Note":  "GUARNIZIONE PORTA SCC 101, ICOMBI 10 GN 1/1"
     },
     {
         "N. Ordine":  "260620",
@@ -20,6 +20,16 @@
         "Note":  "GUARNIZIONE PORTA SCC, CM 61 DAL 04/2004 IL CODICE UNIVOCO SDI PER LA FATTURA È T04ZHR3 ( IL SECONDO CARATTERE È UNO ZERO)"
     },
     {
+        "N. Ordine":  "260617",
+        "Data":  "16/12/2026",
+        "Cod. Cliente":  "C050749",
+        "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
+        "Data Consegna":  "26/12/2026",
+        "Importo":  "436.220000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "TUBAZIONE FLANGIATA 600X600: CURVA 90° E TERMINALE A BECCO - CONFERMA ZINCO 188 DEL 16/12/2026"
+    },
+    {
         "N. Ordine":  "260612",
         "Data":  "15/12/2026",
         "Cod. Cliente":  "C001686",
@@ -28,6 +38,16 @@
         "Importo":  "156.770000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "COPERCHI"
+    },
+    {
+        "N. Ordine":  "260609",
+        "Data":  "14/12/2026",
+        "Cod. Cliente":  "C001320",
+        "Cliente":  "HAPPY MOMENTS RESTAURANT \u0026 SERVICE S.R.L.",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "285.480000",
+        "Agente":  "VENDITA HOTELLERIE",
+        "Note":  "BICCHIERE ACQUA E CALICE VINO"
     },
     {
         "N. Ordine":  "260616",
@@ -48,16 +68,6 @@
         "Importo":  "109.800000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "CASSERUOLE Basato su Offerte di vendita 260610."
-    },
-    {
-        "N. Ordine":  "260609",
-        "Data":  "14/12/2026",
-        "Cod. Cliente":  "C001320",
-        "Cliente":  "HAPPY MOMENTS RESTAURANT \u0026 SERVICE S.R.L.",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "285.480000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "BICCHIERE ACQUA E CALICE VINO"
     },
     {
         "N. Ordine":  "260606",
@@ -130,16 +140,6 @@
         "Note":  "Basato su Offerte di vendita 260585."
     },
     {
-        "N. Ordine":  "260560",
-        "Data":  "17/11/2026",
-        "Cod. Cliente":  "CO52190",
-        "Cliente":  "CORRADO MICHELA BINARIO 1",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "3890.000000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
-    },
-    {
         "N. Ordine":  "260562",
         "Data":  "17/11/2026",
         "Cod. Cliente":  "CO52190",
@@ -148,6 +148,16 @@
         "Importo":  "-485.320000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
+    },
+    {
+        "N. Ordine":  "260560",
+        "Data":  "17/11/2026",
+        "Cod. Cliente":  "CO52190",
+        "Cliente":  "CORRADO MICHELA BINARIO 1",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "3890.000000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
     },
     {
         "N. Ordine":  "260558",
@@ -310,16 +320,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260206",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "CO52962",
-        "Cliente":  "THEMYSCIRA SRL",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "254.850000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "HOTELLERIE"
-    },
-    {
         "N. Ordine":  "260207",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "C051270",
@@ -328,6 +328,16 @@
         "Importo":  "624.550000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
+    },
+    {
+        "N. Ordine":  "260206",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "CO52962",
+        "Cliente":  "THEMYSCIRA SRL",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "254.850000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "HOTELLERIE"
     },
     {
         "N. Ordine":  "260192",
