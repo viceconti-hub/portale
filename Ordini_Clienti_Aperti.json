@@ -30,16 +30,6 @@
         "Note":  "COPERCHI"
     },
     {
-        "N. Ordine":  "260616",
-        "Data":  "14/12/2026",
-        "Cod. Cliente":  "C001516",
-        "Cliente":  "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO",
-        "Data Consegna":  "16/12/2026",
-        "Importo":  "0.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827"
-    },
-    {
         "N. Ordine":  "260608",
         "Data":  "14/12/2026",
         "Cod. Cliente":  "CO51871",
@@ -58,6 +48,16 @@
         "Importo":  "285.480000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "BICCHIERE ACQUA E CALICE VINO"
+    },
+    {
+        "N. Ordine":  "260616",
+        "Data":  "14/12/2026",
+        "Cod. Cliente":  "C001516",
+        "Cliente":  "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO",
+        "Data Consegna":  "16/12/2026",
+        "Importo":  "0.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827"
     },
     {
         "N. Ordine":  "260606",
@@ -310,16 +310,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260206",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "CO52962",
-        "Cliente":  "THEMYSCIRA SRL",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "254.850000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "HOTELLERIE"
-    },
-    {
         "N. Ordine":  "260207",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "C051270",
@@ -328,6 +318,16 @@
         "Importo":  "624.550000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
+    },
+    {
+        "N. Ordine":  "260206",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "CO52962",
+        "Cliente":  "THEMYSCIRA SRL",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "254.850000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "HOTELLERIE"
     },
     {
         "N. Ordine":  "260192",
