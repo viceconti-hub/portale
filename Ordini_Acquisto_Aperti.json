@@ -45,24 +45,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260335",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051503",
-        "Fornitore":  "FAMA INDUSTRIE SRL",
-        "Data Consegna":  "29/12/2026",
-        "Importo":  "117.120000",
-        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
-    },
-    {
-        "N. Ordine":  "260337",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "16/12/2026",
-        "Importo":  "0.000000",
-        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616 PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO"
-    },
-    {
         "N. Ordine":  "260330",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F051522",
@@ -81,13 +63,22 @@
         "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
     },
     {
-        "N. Ordine":  "260340",
+        "N. Ordine":  "260335",
         "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "110.460000",
-        "Note":  ""
+        "Cod. Fornitore":  "F051503",
+        "Fornitore":  "FAMA INDUSTRIE SRL",
+        "Data Consegna":  "29/12/2026",
+        "Importo":  "117.120000",
+        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
+    },
+    {
+        "N. Ordine":  "260337",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "16/12/2026",
+        "Importo":  "0.000000",
+        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616 PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO"
     },
     {
         "N. Ordine":  "260343",
@@ -97,6 +88,15 @@
         "Data Consegna":  "14/12/2026",
         "Importo":  "79.780000",
         "Note":  "ORDINE WEB SLAYER N. 44019: GAZANEO"
+    },
+    {
+        "N. Ordine":  "260340",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "110.460000",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260339",
