@@ -1,5 +1,13 @@
 [
     {
+        "N. DDT":  "260298",
+        "Data":  "15/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Importo":  "1436.250000",
+        "Note":  "AI CARCONI Basato su Ordini cliente 260541. Basato su Ordini d\u0027acquisto 260296."
+    },
+    {
         "N. DDT":  "260292",
         "Data":  "15/12/2026",
         "Cod. Fornitore":  "F000216",
@@ -8,12 +16,36 @@
         "Note":  "RICAMBI LAVASTOVIGLIE - CONFERMA ATA 0003150/I DEL 14/12/2026 - BONIFICO ANTICIPATO 14/12/2026 Basato su Ordini d\u0027acquisto 260336."
     },
     {
+        "N. DDT":  "260295",
+        "Data":  "09/12/2026",
+        "Cod. Fornitore":  "F000146",
+        "Fornitore":  "NUOVA RICAMBI srl",
+        "Importo":  "109.240000",
+        "Note":  "Ns. doc. (ORWEB) 8748/WB. Pagamento contrassegno. Basato su Ordini d\u0027acquisto 260329."
+    },
+    {
+        "N. DDT":  "260297",
+        "Data":  "04/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "243.270000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260327. Conf. REPA 04 228028."
+    },
+    {
         "N. DDT":  "260291",
         "Data":  "04/12/2026",
         "Cod. Fornitore":  "F000894",
         "Fornitore":  "COLD LINE srl",
         "Importo":  "4320.370000",
         "Note":  "LA PASTAFROLLA srl Basato su Ordini cliente 260561 Basato su Ordini d\u0027acquisto 260302."
+    },
+    {
+        "N. DDT":  "260296",
+        "Data":  "03/12/2026",
+        "Cod. Fornitore":  "F050733",
+        "Fornitore":  "IDEA S.R.L.",
+        "Importo":  "324.520000",
+        "Note":  "Basato su Ordini cliente 260558. Basato su Ordini d\u0027acquisto 260316."
     },
     {
         "N. DDT":  "260293",
@@ -30,6 +62,14 @@
         "Fornitore":  "ARISTARCO S.P.A.",
         "Importo":  "983.320000",
         "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI Basato su Ordini d\u0027acquisto 260320."
+    },
+    {
+        "N. DDT":  "260294",
+        "Data":  "02/12/2026",
+        "Cod. Fornitore":  "F000826",
+        "Fornitore":  "FIMAR s.p.a.",
+        "Importo":  "872.910000",
+        "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574. Basato su Ordini d\u0027acquisto 260314."
     },
     {
         "N. DDT":  "260288",
