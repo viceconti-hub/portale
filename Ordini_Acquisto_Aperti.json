@@ -63,6 +63,15 @@
         "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
     },
     {
+        "N. Ordine":  "260340",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "110.460000",
+        "Note":  ""
+    },
+    {
         "N. Ordine":  "260337",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F000894",
@@ -81,15 +90,6 @@
         "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
     },
     {
-        "N. Ordine":  "260340",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "110.460000",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260343",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F000162",
@@ -99,15 +99,6 @@
         "Note":  "ORDINE WEB SLAYER N. 44019: GAZANEO"
     },
     {
-        "N. Ordine":  "260339",
-        "Data":  "07/12/2026",
-        "Cod. Fornitore":  "F050748",
-        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
-        "Data Consegna":  "25/01/2027",
-        "Importo":  "4791.710000",
-        "Note":  "CONFERMA ACCIAIO T\u0026D 3794 DEL 14/12/2026 RIF. RSA CHIARELLI - DM1120 IN PIU\u0027 RISPETTO ALL\u0027ORDINE CLIENTE, DA CHIARIRE. Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
-    },
-    {
         "N. Ordine":  "260334",
         "Data":  "07/12/2026",
         "Cod. Fornitore":  "F000894",
@@ -115,6 +106,15 @@
         "Data Consegna":  "08/02/2027",
         "Importo":  "7963.260000",
         "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
+    },
+    {
+        "N. Ordine":  "260339",
+        "Data":  "07/12/2026",
+        "Cod. Fornitore":  "F050748",
+        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
+        "Data Consegna":  "25/01/2027",
+        "Importo":  "4791.710000",
+        "Note":  "CONFERMA ACCIAIO T\u0026D 3794 DEL 14/12/2026 RIF. RSA CHIARELLI - DM1120 IN PIU\u0027 RISPETTO ALL\u0027ORDINE CLIENTE, DA CHIARIRE. Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
         "N. Ordine":  "260328",
