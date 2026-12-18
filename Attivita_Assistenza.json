@@ -28,62 +28,6 @@
         "Note":  ""
     },
     {
-        "N. Attivita":  "7900",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "16/12/2026",
-        "Ora Inizio":  "1327",
-        "Ora Fine":  "1427",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "CO52201",
-        "Cliente":  "CHECK Srl BAR MATER DEI",
-        "Contenuto":  "LAVABICCHIERI ELETTRONICA AF35.25E RB,CESTO TONDO ø 35 CM,2 DOSATORI ,h UTILE 25cm, CICLO 90/120/180",
-        "Citta":  "LAGONEGRO",
-        "Note":  "NON FA L\u0027AUTOLAVAGGIO + CONTROLLARE LA FRIGGITRICE FIMAR"
-    },
-    {
-        "N. Attivita":  "7899",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "16/12/2026",
-        "Ora Inizio":  "1322",
-        "Ora Fine":  "1422",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "CO52481",
-        "Cliente":  "LANIFICIO MANGO SRLS",
-        "Contenuto":  "MACCHINA SOTTOVUOTO A CAMPANA, BARRA SALDANTE CM 31,COPERCHIO MANUALE,VASCA IN ACCIAIO SMALTATO,CONT",
-        "Citta":  "LAGONEGRO",
-        "Note":  "NON SALDA"
-    },
-    {
-        "N. Attivita":  "7898",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "16/12/2026",
-        "Ora Inizio":  "1316",
-        "Ora Fine":  "1416",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C001628",
-        "Cliente":  "ACAL SRL",
-        "Contenuto":  "RATIONAL SelfCookingCenter 5 SENSES mod. 61 UNITA\u0027 ELETTRICA - KW 11",
-        "Citta":  "NEMOLI",
-        "Note":  "SOSTITUZIONE LAMPADINA"
-    },
-    {
-        "N. Attivita":  "7897",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "16/12/2026",
-        "Ora Inizio":  "1751",
-        "Ora Fine":  "1851",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C051685",
-        "Cliente":  "TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO",
-        "Contenuto":  "CUCINA A GAS 4 FUOCHI C/MOBILE MOD.PCG8FG7,Kcal/h 16767/19,5kw(1x3,3+2x4,5+1x7,2),80x70x90h cm",
-        "Citta":  "LAURIA",
-        "Note":  "CONTROLLO FUOCO"
-    },
-    {
         "N. Attivita":  "7892",
         "Priorita":  "1",
         "Utente":  "Gianni",
@@ -236,20 +180,6 @@
         "Contenuto":  "CUOCIPASTA A GAS 1VASCA 24,5LT MOD.Z7PCGD1KF0 SEIRE  EVO700,CON MOBILE, 11,5KW/Kcal 9889,31, 40x70x8",
         "Citta":  "LAURIA",
         "Note":  "FARE PREVENTIVO RUBINETTO CARICO ACQUA"
-    },
-    {
-        "N. Attivita":  "7784",
-        "Priorita":  "2",
-        "Utente":  "Gianni",
-        "Data":  "31/10/2026",
-        "Ora Inizio":  "1033",
-        "Ora Fine":  "1133",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C000865",
-        "Cliente":  "Pasticceria Gelateria Tuzio di TUZIO ANDREA",
-        "Contenuto":  "PLANETARIA COMIDA SELENE 60 con vasca da Litri 60, 4 velocità, V400/tri+N W 1.500, peso Kg 360, cm 7",
-        "Citta":  "SENISE",
-        "Note":  "SI è ROTTA LA FRUSTA, RIORDINARE"
     },
     {
         "N. Attivita":  "7781",
