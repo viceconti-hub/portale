@@ -90,15 +90,6 @@
         "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
     },
     {
-        "N. Ordine":  "260337",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "16/12/2026",
-        "Importo":  "0.000000",
-        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616 PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO"
-    },
-    {
         "N. Ordine":  "260335",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F051503",
@@ -115,6 +106,15 @@
         "Data Consegna":  "14/12/2026",
         "Importo":  "79.780000",
         "Note":  "ORDINE WEB SLAYER N. 44019: GAZANEO"
+    },
+    {
+        "N. Ordine":  "260337",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "16/12/2026",
+        "Importo":  "0.000000",
+        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616 PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO"
     },
     {
         "N. Ordine":  "260339",
