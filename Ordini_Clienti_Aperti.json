@@ -1,15 +1,5 @@
 [
     {
-        "N. Ordine":  "260623",
-        "Data":  "17/12/2026",
-        "Cod. Cliente":  "C001084",
-        "Cliente":  "TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA",
-        "Data Consegna":  "15/01/2027",
-        "Importo":  "9150.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA"
-    },
-    {
         "N. Ordine":  "260622",
         "Data":  "17/12/2026",
         "Cod. Cliente":  "CO52631",
@@ -18,6 +8,16 @@
         "Importo":  "203.350000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "GUARNIZIONE PORTA SCC 101, ICOMBI 10 GN 1/1"
+    },
+    {
+        "N. Ordine":  "260623",
+        "Data":  "17/12/2026",
+        "Cod. Cliente":  "C001084",
+        "Cliente":  "TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA",
+        "Data Consegna":  "15/01/2027",
+        "Importo":  "9150.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA"
     },
     {
         "N. Ordine":  "260617",
@@ -50,6 +50,16 @@
         "Note":  "COPERCHI"
     },
     {
+        "N. Ordine":  "260616",
+        "Data":  "14/12/2026",
+        "Cod. Cliente":  "C001516",
+        "Cliente":  "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO",
+        "Data Consegna":  "16/12/2026",
+        "Importo":  "0.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827"
+    },
+    {
         "N. Ordine":  "260608",
         "Data":  "14/12/2026",
         "Cod. Cliente":  "CO51871",
@@ -68,16 +78,6 @@
         "Importo":  "285.480000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "BICCHIERE ACQUA E CALICE VINO"
-    },
-    {
-        "N. Ordine":  "260616",
-        "Data":  "14/12/2026",
-        "Cod. Cliente":  "C001516",
-        "Cliente":  "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO",
-        "Data Consegna":  "16/12/2026",
-        "Importo":  "0.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827"
     },
     {
         "N. Ordine":  "260606",
