@@ -1,5 +1,14 @@
 [
     {
+        "N. Ordine":  "260341",
+        "Data":  "17/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "62.650000",
+        "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. Basato su Ordini cliente 260620."
+    },
+    {
         "N. Ordine":  "260342",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000906",
@@ -9,13 +18,13 @@
         "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
     },
     {
-        "N. Ordine":  "260341",
+        "N. Ordine":  "260344",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000102",
         "Fornitore":  "REPA ITALIA SRL",
         "Data Consegna":  "17/12/2026",
-        "Importo":  "62.650000",
-        "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. Basato su Ordini cliente 260620."
+        "Importo":  "449.500000",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260338",
@@ -63,15 +72,6 @@
         "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
     },
     {
-        "N. Ordine":  "260340",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "110.460000",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260337",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F000894",
@@ -99,15 +99,6 @@
         "Note":  "ORDINE WEB SLAYER N. 44019: GAZANEO"
     },
     {
-        "N. Ordine":  "260334",
-        "Data":  "07/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "08/02/2027",
-        "Importo":  "7963.260000",
-        "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
-    },
-    {
         "N. Ordine":  "260339",
         "Data":  "07/12/2026",
         "Cod. Fornitore":  "F050748",
@@ -117,13 +108,13 @@
         "Note":  "CONFERMA ACCIAIO T\u0026D 3794 DEL 14/12/2026 RIF. RSA CHIARELLI - DM1120 IN PIU\u0027 RISPETTO ALL\u0027ORDINE CLIENTE, DA CHIARIRE. Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
-        "N. Ordine":  "260328",
-        "Data":  "04/12/2026",
-        "Cod. Fornitore":  "F000162",
-        "Fornitore":  "SLAYER BLADES SRL",
-        "Data Consegna":  "04/12/2026",
-        "Importo":  "141.240000",
-        "Note":  "ORDINE WEB SLAYER N. 43834"
+        "N. Ordine":  "260334",
+        "Data":  "07/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "08/02/2027",
+        "Importo":  "7963.260000",
+        "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
         "N. Ordine":  "260327",
@@ -133,6 +124,15 @@
         "Data Consegna":  "04/12/2026",
         "Importo":  "326.590000",
         "Note":  ""
+    },
+    {
+        "N. Ordine":  "260328",
+        "Data":  "04/12/2026",
+        "Cod. Fornitore":  "F000162",
+        "Fornitore":  "SLAYER BLADES SRL",
+        "Data Consegna":  "04/12/2026",
+        "Importo":  "141.240000",
+        "Note":  "ORDINE WEB SLAYER N. 43834"
     },
     {
         "N. Ordine":  "260323",
