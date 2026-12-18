@@ -1,14 +1,5 @@
 [
     {
-        "N. Ordine":  "260345",
-        "Data":  "18/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "18/12/2026",
-        "Importo":  "143.640000",
-        "Note":  "SPESE DI SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA, GRAZIE"
-    },
-    {
         "N. Ordine":  "260346",
         "Data":  "18/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -18,13 +9,22 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260342",
+        "N. Ordine":  "260345",
+        "Data":  "18/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "18/12/2026",
+        "Importo":  "143.640000",
+        "Note":  "SPESE DI SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA, GRAZIE"
+    },
+    {
+        "N. Ordine":  "260344",
         "Data":  "17/12/2026",
-        "Cod. Fornitore":  "F000906",
-        "Fornitore":  "FRIULINOX ALI GROUP S.R.L.",
-        "Data Consegna":  "15/01/2027",
-        "Importo":  "4948.320000",
-        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "449.500000",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260341",
@@ -36,13 +36,13 @@
         "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. Basato su Ordini cliente 260620."
     },
     {
-        "N. Ordine":  "260344",
+        "N. Ordine":  "260342",
         "Data":  "17/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "449.500000",
-        "Note":  ""
+        "Cod. Fornitore":  "F000906",
+        "Fornitore":  "FRIULINOX ALI GROUP S.R.L.",
+        "Data Consegna":  "15/01/2027",
+        "Importo":  "4948.320000",
+        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
     },
     {
         "N. Ordine":  "260338",
@@ -90,6 +90,15 @@
         "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
     },
     {
+        "N. Ordine":  "260337",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "16/12/2026",
+        "Importo":  "0.000000",
+        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616 PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO"
+    },
+    {
         "N. Ordine":  "260335",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F051503",
@@ -106,15 +115,6 @@
         "Data Consegna":  "14/12/2026",
         "Importo":  "79.780000",
         "Note":  "ORDINE WEB SLAYER N. 44019: GAZANEO"
-    },
-    {
-        "N. Ordine":  "260337",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "16/12/2026",
-        "Importo":  "0.000000",
-        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616 PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO"
     },
     {
         "N. Ordine":  "260339",
@@ -135,15 +135,6 @@
         "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
-        "N. Ordine":  "260328",
-        "Data":  "04/12/2026",
-        "Cod. Fornitore":  "F000162",
-        "Fornitore":  "SLAYER BLADES SRL",
-        "Data Consegna":  "04/12/2026",
-        "Importo":  "141.240000",
-        "Note":  "ORDINE WEB SLAYER N. 43834"
-    },
-    {
         "N. Ordine":  "260327",
         "Data":  "04/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -151,6 +142,15 @@
         "Data Consegna":  "04/12/2026",
         "Importo":  "326.590000",
         "Note":  ""
+    },
+    {
+        "N. Ordine":  "260328",
+        "Data":  "04/12/2026",
+        "Cod. Fornitore":  "F000162",
+        "Fornitore":  "SLAYER BLADES SRL",
+        "Data Consegna":  "04/12/2026",
+        "Importo":  "141.240000",
+        "Note":  "ORDINE WEB SLAYER N. 43834"
     },
     {
         "N. Ordine":  "260323",
