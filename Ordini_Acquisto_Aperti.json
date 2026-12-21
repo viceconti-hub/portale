@@ -1,5 +1,14 @@
 [
     {
+        "N. Ordine":  "260202",
+        "Data":  "21/12/2026",
+        "Cod. Fornitore":  "F051515",
+        "Fornitore":  "CUSTOM SPA",
+        "Data Consegna":  "21/12/2026",
+        "Importo":  "201.300000",
+        "Note":  "GRUPPO STAMPANTE SUPERIORE FUJITSU FILM 3000 (X MACH 5000 E MACH 120)"
+    },
+    {
         "N. Ordine":  "260347",
         "Data":  "21/12/2026",
         "Cod. Fornitore":  "F000894",
@@ -27,6 +36,15 @@
         "Note":  ""
     },
     {
+        "N. Ordine":  "260344",
+        "Data":  "17/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "449.500000",
+        "Note":  ""
+    },
+    {
         "N. Ordine":  "260341",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -43,15 +61,6 @@
         "Data Consegna":  "15/01/2027",
         "Importo":  "4948.320000",
         "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
-    },
-    {
-        "N. Ordine":  "260344",
-        "Data":  "17/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "449.500000",
-        "Note":  ""
     },
     {
         "N. Ordine":  "260338",
@@ -81,24 +90,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260330",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "257.300000",
-        "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
-    },
-    {
-        "N. Ordine":  "260331",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000821",
-        "Fornitore":  "IFI Spa",
-        "Data Consegna":  "12/01/2027",
-        "Importo":  "3253.260000",
-        "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
-    },
-    {
         "N. Ordine":  "260335",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F051503",
@@ -115,6 +106,24 @@
         "Data Consegna":  "16/12/2026",
         "Importo":  "0.000000",
         "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616 PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO"
+    },
+    {
+        "N. Ordine":  "260330",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "257.300000",
+        "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
+    },
+    {
+        "N. Ordine":  "260331",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F000821",
+        "Fornitore":  "IFI Spa",
+        "Data Consegna":  "12/01/2027",
+        "Importo":  "3253.260000",
+        "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
     },
     {
         "N. Ordine":  "260343",
@@ -232,15 +241,6 @@
         "Data Consegna":  "07/12/2026",
         "Importo":  "3528.120000",
         "Note":  "AI CARCONI Basato su Ordini cliente 260541."
-    },
-    {
-        "N. Ordine":  "260202",
-        "Data":  "05/08/2026",
-        "Cod. Fornitore":  "F051515",
-        "Fornitore":  "CUSTOM SPA",
-        "Data Consegna":  "05/08/2026",
-        "Importo":  "402.600000",
-        "Note":  "GRUPPO STAMPANTE SUPERIORE FUJITSU FILM 3000 (X MACH 5000 E MACH 120)"
     },
     {
         "N. Ordine":  "240531",
