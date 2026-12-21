@@ -1,9 +1,51 @@
 [
     {
+        "N. Attivita":  "7908",
+        "Priorita":  "1",
+        "Utente":  "Gianni",
+        "Data":  "21/12/2026",
+        "Ora Inizio":  "800",
+        "Ora Fine":  "815",
+        "Tipo":  "ASSISTENZA",
+        "Cod. Cliente":  "C000405",
+        "Cliente":  "SIRTAKI S.R.L.S",
+        "Contenuto":  "CUOCIPASTA A GAS SERIE 900K4 PERF,MONOVASCA 40LT,40x90x85cm,13,8KW/Kcal/h 11866,CESTI NON INCL",
+        "Citta":  "NEMOLI",
+        "Note":  "CONSEGNARE MANOPOLA"
+    },
+    {
+        "N. Attivita":  "7907",
+        "Priorita":  "1",
+        "Utente":  "Gianni",
+        "Data":  "21/12/2026",
+        "Ora Inizio":  "1340",
+        "Ora Fine":  "1440",
+        "Tipo":  "CONSEGNA",
+        "Cod. Cliente":  "C001516",
+        "Cliente":  "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO",
+        "Contenuto":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) -",
+        "Citta":  "TRECCHINA",
+        "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827 Basato su Ordini cliente 260616."
+    },
+    {
+        "N. Attivita":  "7906",
+        "Priorita":  "1",
+        "Utente":  "Gianni",
+        "Data":  "21/12/2026",
+        "Ora Inizio":  "1335",
+        "Ora Fine":  "1350",
+        "Tipo":  "CONSEGNA",
+        "Cod. Cliente":  "CO52077",
+        "Cliente":  "MADI SNC di DISMA CASELLA \u0026 C.",
+        "Contenuto":  "DETERSIVI Basato su Ordini cliente 260631.",
+        "Citta":  "TRECCHINA",
+        "Note":  ""
+    },
+    {
         "N. Attivita":  "7905",
         "Priorita":  "1",
         "Utente":  "Gianni",
-        "Data":  "18/12/2026",
+        "Data":  "21/12/2026",
         "Ora Inizio":  "1329",
         "Ora Fine":  "1429",
         "Tipo":  "ASSISTENZA",
@@ -17,7 +59,7 @@
         "N. Attivita":  "7904",
         "Priorita":  "1",
         "Utente":  "Gianni",
-        "Data":  "18/12/2026",
+        "Data":  "21/12/2026",
         "Ora Inizio":  "1319",
         "Ora Fine":  "1419",
         "Tipo":  "ASSISTENZA",
@@ -31,7 +73,7 @@
         "N. Attivita":  "7903",
         "Priorita":  "1",
         "Utente":  "Gianni",
-        "Data":  "17/12/2026",
+        "Data":  "21/12/2026",
         "Ora Inizio":  "1155",
         "Ora Fine":  "1255",
         "Tipo":  "ASSISTENZA",
@@ -42,24 +84,10 @@
         "Note":  "PRODUZIONE ANOMALA"
     },
     {
-        "N. Attivita":  "7902",
-        "Priorita":  "1",
-        "Utente":  "prospero",
-        "Data":  "17/12/2026",
-        "Ora Inizio":  "1010",
-        "Ora Fine":  "1025",
-        "Tipo":  "CONSEGNA",
-        "Cod. Cliente":  "C000022",
-        "Cliente":  "AGUA LOCA DI D\u0027IMPERIO NICOLA",
-        "Contenuto":  "DETERGENTE Basato su Ordini cliente 260621.",
-        "Citta":  "LAURIA",
-        "Note":  ""
-    },
-    {
         "N. Attivita":  "7892",
         "Priorita":  "1",
         "Utente":  "Gianni",
-        "Data":  "05/12/2026",
+        "Data":  "22/12/2026",
         "Ora Inizio":  "1000",
         "Ora Fine":  "1100",
         "Tipo":  "ASSISTENZA",
@@ -68,20 +96,6 @@
         "Contenuto":  "FORNO CUCINA",
         "Citta":  "RIVELLO",
         "Note":  "NON SI FERMA AL RAGGIUNGIMENTO DELLA TEMPERATURA"
-    },
-    {
-        "N. Attivita":  "7889",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "04/12/2026",
-        "Ora Inizio":  "935",
-        "Ora Fine":  "1035",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C000405",
-        "Cliente":  "SIRTAKI S.R.L.S",
-        "Contenuto":  "CUOCIPASTA A GAS SERIE 900K4 PERF,MONOVASCA 40LT,40x90x85cm,13,8KW/Kcal/h 11866,CESTI NON INCL",
-        "Citta":  "NEMOLI",
-        "Note":  "ORDINARE RUBINETTO CARICO ACQUA CON MANOPOLA"
     },
     {
         "N. Attivita":  "7888",
@@ -98,20 +112,6 @@
         "Note":  "REVISIONE"
     },
     {
-        "N. Attivita":  "7887",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "30/11/2026",
-        "Ora Inizio":  "1305",
-        "Ora Fine":  "1405",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C001261",
-        "Cliente":  "CARNI LIMONGI SRL",
-        "Contenuto":  "CONFEZIONATR. SOTTOVUOTO VM98",
-        "Citta":  "LAURIA",
-        "Note":  ""
-    },
-    {
         "N. Attivita":  "7882",
         "Priorita":  "1",
         "Utente":  "Gianni",
@@ -124,20 +124,6 @@
         "Contenuto":  "BRASIERA ELETTRICA SERIE900K4, MANUALE, 85LT, 80x90x85h cm, 14 KW",
         "Citta":  "LAURIA",
         "Note":  ""
-    },
-    {
-        "N. Attivita":  "7881",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "25/11/2026",
-        "Ora Inizio":  "1542",
-        "Ora Fine":  "1642",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C001516",
-        "Cliente":  "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO",
-        "Contenuto":  "ARMADIO CONGELATORE WIND A90/1T, 1PORTA,-10°-30°C,VENTILATO,CAP.872L,20 COPPIE GUIDA EN 60x80, PLUG-",
-        "Citta":  "TRECCHINA",
-        "Note":  "RICHIEDERE VENTOLE IN GARANZIA"
     },
     {
         "N. Attivita":  "7866",
@@ -208,20 +194,6 @@
         "Contenuto":  "CUOCIPASTA A GAS 1VASCA 24,5LT MOD.Z7PCGD1KF0 SEIRE  EVO700,CON MOBILE, 11,5KW/Kcal 9889,31, 40x70x8",
         "Citta":  "LAURIA",
         "Note":  "FARE PREVENTIVO RUBINETTO CARICO ACQUA"
-    },
-    {
-        "N. Attivita":  "7781",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "28/10/2026",
-        "Ora Inizio":  "1500",
-        "Ora Fine":  "1600",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "CO51719",
-        "Cliente":  "BELLAVISTA BAR RISTORANTE PIZZERIA di PAPA MICHELA",
-        "Contenuto":  "LAVASTOVIGLIE A CAPPOTTA MACH MS 900",
-        "Citta":  "SANTA DOMENICA TALAO",
-        "Note":  ""
     },
     {
         "N. Attivita":  "7757",
