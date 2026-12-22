@@ -20,16 +20,6 @@
         "Note":  "DETERSIVI"
     },
     {
-        "N. Ordine":  "260628",
-        "Data":  "20/12/2026",
-        "Cod. Cliente":  "CO53025",
-        "Cliente":  "G. E. F.LLI FIORETTI SRL",
-        "Data Consegna":  "10/02/2027",
-        "Importo":  "31720.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260629",
         "Data":  "20/12/2026",
         "Cod. Cliente":  "CO53030",
@@ -38,6 +28,16 @@
         "Importo":  "501.570000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Coppia guide tipo C 505 mm per griglie 53x53 - GN1/1 -43x53 + GRIGLIA PLASTIFICATA GN 1/1 (325×530 mm) + Pala pizza allum.anodizzato forata rettang. 41x 41 cm manico 1.20  mt"
+    },
+    {
+        "N. Ordine":  "260628",
+        "Data":  "20/12/2026",
+        "Cod. Cliente":  "CO53025",
+        "Cliente":  "G. E. F.LLI FIORETTI SRL",
+        "Data Consegna":  "10/02/2027",
+        "Importo":  "31720.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260622",
@@ -130,16 +130,6 @@
         "Note":  "Basato su Offerte di vendita 260602."
     },
     {
-        "N. Ordine":  "260586",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C050651",
-        "Cliente":  "MS NAPOLEONE SRL",
-        "Data Consegna":  "10/02/2027",
-        "Importo":  "22000.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Basato su Offerte di vendita 260597."
-    },
-    {
         "N. Ordine":  "260588",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C001392",
@@ -148,6 +138,16 @@
         "Importo":  "40.410000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
+    },
+    {
+        "N. Ordine":  "260586",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C050651",
+        "Cliente":  "MS NAPOLEONE SRL",
+        "Data Consegna":  "10/02/2027",
+        "Importo":  "22000.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "Basato su Offerte di vendita 260597."
     },
     {
         "N. Ordine":  "260601",
@@ -180,16 +180,6 @@
         "Note":  "Basato su Offerte di vendita 260585."
     },
     {
-        "N. Ordine":  "260560",
-        "Data":  "17/11/2026",
-        "Cod. Cliente":  "CO52190",
-        "Cliente":  "CORRADO MICHELA BINARIO 1",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "3890.000000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
-    },
-    {
         "N. Ordine":  "260562",
         "Data":  "17/11/2026",
         "Cod. Cliente":  "CO52190",
@@ -198,6 +188,16 @@
         "Importo":  "-485.320000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
+    },
+    {
+        "N. Ordine":  "260560",
+        "Data":  "17/11/2026",
+        "Cod. Cliente":  "CO52190",
+        "Cliente":  "CORRADO MICHELA BINARIO 1",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "3890.000000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
     },
     {
         "N. Ordine":  "260558",
@@ -310,16 +310,6 @@
         "Note":  "PENSILE ANTE SCORREVOLI C/1 RIPIANO INTERNO REGOLABILE LISCIO,ACCIAIO AISI 304, 120X40X60 CM Basato su Offerte di vendita 260405."
     },
     {
-        "N. Ordine":  "260409",
-        "Data":  "24/08/2026",
-        "Cod. Cliente":  "C001501",
-        "Cliente":  "OLIVIERI AGOSTINO",
-        "Data Consegna":  "24/08/2026",
-        "Importo":  "61.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "TAGLIERE 70X40X2 Basato su Offerte di vendita 260363."
-    },
-    {
         "N. Ordine":  "260410",
         "Data":  "24/08/2026",
         "Cod. Cliente":  "C001614",
@@ -328,6 +318,16 @@
         "Importo":  "34.060000",
         "Agente":  "VENDITA RICAMBI",
         "Note":  "TERMOSTATO RANKO K50 P1115"
+    },
+    {
+        "N. Ordine":  "260409",
+        "Data":  "24/08/2026",
+        "Cod. Cliente":  "C001501",
+        "Cliente":  "OLIVIERI AGOSTINO",
+        "Data Consegna":  "24/08/2026",
+        "Importo":  "61.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "TAGLIERE 70X40X2 Basato su Offerte di vendita 260363."
     },
     {
         "N. Ordine":  "260400",
@@ -370,16 +370,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260206",
-        "Data":  "15/06/2026",
-        "Cod. Cliente":  "CO52962",
-        "Cliente":  "THEMYSCIRA SRL",
-        "Data Consegna":  "15/06/2026",
-        "Importo":  "254.850000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "HOTELLERIE"
-    },
-    {
         "N. Ordine":  "260207",
         "Data":  "15/06/2026",
         "Cod. Cliente":  "C051270",
@@ -388,6 +378,16 @@
         "Importo":  "624.550000",
         "Agente":  "-Nessun addetto vendite-",
         "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
+    },
+    {
+        "N. Ordine":  "260206",
+        "Data":  "15/06/2026",
+        "Cod. Cliente":  "CO52962",
+        "Cliente":  "THEMYSCIRA SRL",
+        "Data Consegna":  "15/06/2026",
+        "Importo":  "254.850000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "HOTELLERIE"
     },
     {
         "N. Ordine":  "260192",
