@@ -1,14 +1,5 @@
 [
     {
-        "N. Ordine":  "260347",
-        "Data":  "21/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "20/12/2026",
-        "Importo":  "204.350000",
-        "Note":  "GALLO FORCELLO 2 s.r.l. Basato su Ordini cliente 260629."
-    },
-    {
         "N. Ordine":  "260202",
         "Data":  "21/12/2026",
         "Cod. Fornitore":  "F051515",
@@ -18,13 +9,13 @@
         "Note":  "GRUPPO STAMPANTE SUPERIORE FUJITSU FILM 3000 (X MACH 5000 E MACH 120)"
     },
     {
-        "N. Ordine":  "260346",
-        "Data":  "18/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "18/12/2026",
-        "Importo":  "331.050000",
-        "Note":  ""
+        "N. Ordine":  "260347",
+        "Data":  "21/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "20/12/2026",
+        "Importo":  "204.350000",
+        "Note":  "GALLO FORCELLO 2 s.r.l. Basato su Ordini cliente 260629."
     },
     {
         "N. Ordine":  "260345",
@@ -34,6 +25,15 @@
         "Data Consegna":  "18/12/2026",
         "Importo":  "143.640000",
         "Note":  "SPESE DI SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA, GRAZIE"
+    },
+    {
+        "N. Ordine":  "260346",
+        "Data":  "18/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "18/12/2026",
+        "Importo":  "331.050000",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260344",
@@ -108,15 +108,6 @@
         "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
     },
     {
-        "N. Ordine":  "260335",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051503",
-        "Fornitore":  "FAMA INDUSTRIE SRL",
-        "Data Consegna":  "29/12/2026",
-        "Importo":  "117.120000",
-        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
-    },
-    {
         "N. Ordine":  "260343",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F000162",
@@ -124,6 +115,15 @@
         "Data Consegna":  "14/12/2026",
         "Importo":  "79.780000",
         "Note":  "ORDINE WEB SLAYER N. 44019: GAZANEO"
+    },
+    {
+        "N. Ordine":  "260335",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051503",
+        "Fornitore":  "FAMA INDUSTRIE SRL",
+        "Data Consegna":  "29/12/2026",
+        "Importo":  "117.120000",
+        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
     },
     {
         "N. Ordine":  "260334",
