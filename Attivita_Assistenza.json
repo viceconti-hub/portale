@@ -1,19 +1,5 @@
 [
     {
-        "N. Attivita":  "7911",
-        "Priorita":  "1",
-        "Utente":  "Gianni",
-        "Data":  "22/12/2026",
-        "Ora Inizio":  "919",
-        "Ora Fine":  "1019",
-        "Tipo":  "ASSISTENZA",
-        "Cod. Cliente":  "C000766",
-        "Cliente":  "MINIMARKET di PAPALEO GIOVANNI",
-        "Contenuto":  "BILANCIA ELETTRONICA PORTATA KG 12/30 MOD. MACH 120 R PLUS",
-        "Citta":  "MARATEA",
-        "Note":  "SOSTITUZIONE GRUPPO DI STAMPA"
-    },
-    {
         "N. Attivita":  "7910",
         "Priorita":  "1",
         "Utente":  "Gianni",
