@@ -10,6 +10,16 @@
         "Note":  "COLTELLO"
     },
     {
+        "N. Ordine":  "260639",
+        "Data":  "23/12/2026",
+        "Cod. Cliente":  "C001059",
+        "Cliente":  "SUANNO \u002789 S.r.l.",
+        "Data Consegna":  "23/12/2026",
+        "Importo":  "292.800000",
+        "Agente":  "VENDITA RICAMBI",
+        "Note":  "SCHEDA ELETTRONICA DISPLAY"
+    },
+    {
         "N. Ordine":  "260629",
         "Data":  "20/12/2026",
         "Cod. Cliente":  "CO53030",
@@ -50,16 +60,6 @@
         "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA"
     },
     {
-        "N. Ordine":  "260617",
-        "Data":  "16/12/2026",
-        "Cod. Cliente":  "C050749",
-        "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
-        "Data Consegna":  "26/12/2026",
-        "Importo":  "436.220000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "TUBAZIONE FLANGIATA 600X600: CURVA 90° E TERMINALE A BECCO - CONFERMA ZINCO 188 DEL 16/12/2026"
-    },
-    {
         "N. Ordine":  "260620",
         "Data":  "16/12/2026",
         "Cod. Cliente":  "CO53029",
@@ -68,6 +68,16 @@
         "Importo":  "102.090000",
         "Agente":  "VENDITA RICAMBI",
         "Note":  "GUARNIZIONE PORTA SCC, CM 61 DAL 04/2004 IL CODICE UNIVOCO SDI PER LA FATTURA È T04ZHR3 ( IL SECONDO CARATTERE È UNO ZERO)"
+    },
+    {
+        "N. Ordine":  "260617",
+        "Data":  "16/12/2026",
+        "Cod. Cliente":  "C050749",
+        "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
+        "Data Consegna":  "26/12/2026",
+        "Importo":  "436.220000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "TUBAZIONE FLANGIATA 600X600: CURVA 90° E TERMINALE A BECCO - CONFERMA ZINCO 188 DEL 16/12/2026"
     },
     {
         "N. Ordine":  "260608",
@@ -100,16 +110,6 @@
         "Note":  "Basato su Offerte di vendita 260602."
     },
     {
-        "N. Ordine":  "260586",
-        "Data":  "02/12/2026",
-        "Cod. Cliente":  "C050651",
-        "Cliente":  "MS NAPOLEONE SRL",
-        "Data Consegna":  "10/02/2027",
-        "Importo":  "22000.000000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Basato su Offerte di vendita 260597."
-    },
-    {
         "N. Ordine":  "260588",
         "Data":  "02/12/2026",
         "Cod. Cliente":  "C001392",
@@ -118,6 +118,16 @@
         "Importo":  "40.410000",
         "Agente":  "VENDITA HOTELLERIE",
         "Note":  "BACINELLA IN POLICARBONATO E COPERCHIO"
+    },
+    {
+        "N. Ordine":  "260586",
+        "Data":  "02/12/2026",
+        "Cod. Cliente":  "C050651",
+        "Cliente":  "MS NAPOLEONE SRL",
+        "Data Consegna":  "10/02/2027",
+        "Importo":  "22000.000000",
+        "Agente":  "-Nessun addetto vendite-",
+        "Note":  "Basato su Offerte di vendita 260597."
     },
     {
         "N. Ordine":  "260601",
@@ -150,16 +160,6 @@
         "Note":  "Basato su Offerte di vendita 260585."
     },
     {
-        "N. Ordine":  "260562",
-        "Data":  "17/11/2026",
-        "Cod. Cliente":  "CO52190",
-        "Cliente":  "CORRADO MICHELA BINARIO 1",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "-485.320000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
-    },
-    {
         "N. Ordine":  "260560",
         "Data":  "17/11/2026",
         "Cod. Cliente":  "CO52190",
@@ -168,6 +168,16 @@
         "Importo":  "3890.000000",
         "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "FORNO CUPPONE CUP.TZ435/2M-C5P-CP TIZIANO 2 CAMERE RES.POTENZIATE - ATTIVITA\u0027 7837 CHIAMATA 260257 Basato su Offerte di vendita 260518."
+    },
+    {
+        "N. Ordine":  "260562",
+        "Data":  "17/11/2026",
+        "Cod. Cliente":  "CO52190",
+        "Cliente":  "CORRADO MICHELA BINARIO 1",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "-485.320000",
+        "Agente":  "VENDITA ATTREZZATURE",
+        "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
     },
     {
         "N. Ordine":  "260558",
