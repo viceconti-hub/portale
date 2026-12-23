@@ -36,15 +36,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260344",
-        "Data":  "17/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "449.500000",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260341",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -61,6 +52,15 @@
         "Data Consegna":  "15/01/2027",
         "Importo":  "4948.320000",
         "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
+    },
+    {
+        "N. Ordine":  "260344",
+        "Data":  "17/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "449.500000",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260338",
@@ -90,15 +90,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260335",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051503",
-        "Fornitore":  "FAMA INDUSTRIE SRL",
-        "Data Consegna":  "29/12/2026",
-        "Importo":  "117.120000",
-        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
-    },
-    {
         "N. Ordine":  "260330",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F051522",
@@ -115,6 +106,15 @@
         "Data Consegna":  "12/01/2027",
         "Importo":  "3253.260000",
         "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
+    },
+    {
+        "N. Ordine":  "260335",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051503",
+        "Fornitore":  "FAMA INDUSTRIE SRL",
+        "Data Consegna":  "29/12/2026",
+        "Importo":  "117.120000",
+        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
     },
     {
         "N. Ordine":  "260343",
@@ -171,15 +171,6 @@
         "Note":  "AUTORIZZO TRASPORTO SPECIALE"
     },
     {
-        "N. Ordine":  "260315",
-        "Data":  "30/11/2026",
-        "Cod. Fornitore":  "F050748",
-        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
-        "Data Consegna":  "27/11/2026",
-        "Importo":  "1653.340000",
-        "Note":  "ALBANESE Basato su Ordini cliente 260574."
-    },
-    {
         "N. Ordine":  "260311",
         "Data":  "28/11/2026",
         "Cod. Fornitore":  "F000915",
@@ -223,15 +214,6 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "1659.200000",
         "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
-    },
-    {
-        "N. Ordine":  "260317",
-        "Data":  "16/11/2026",
-        "Cod. Fornitore":  "F050748",
-        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
-        "Data Consegna":  "07/12/2026",
-        "Importo":  "3528.120000",
-        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
     },
     {
         "N. Ordine":  "240531",
