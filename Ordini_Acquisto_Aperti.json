@@ -45,15 +45,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260342",
-        "Data":  "17/12/2026",
-        "Cod. Fornitore":  "F000906",
-        "Fornitore":  "FRIULINOX ALI GROUP S.R.L.",
-        "Data Consegna":  "15/01/2027",
-        "Importo":  "4948.320000",
-        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
-    },
-    {
         "N. Ordine":  "260341",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -61,6 +52,15 @@
         "Data Consegna":  "17/12/2026",
         "Importo":  "62.650000",
         "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. Basato su Ordini cliente 260620."
+    },
+    {
+        "N. Ordine":  "260342",
+        "Data":  "17/12/2026",
+        "Cod. Fornitore":  "F000906",
+        "Fornitore":  "FRIULINOX ALI GROUP S.R.L.",
+        "Data Consegna":  "15/01/2027",
+        "Importo":  "4948.320000",
+        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
     },
     {
         "N. Ordine":  "260338",
@@ -72,15 +72,6 @@
         "Note":  "TUBAZIONE FLANGIATA 600X600: CURVA 90° E TERMINALE A BECCO - CONFERMA ZINCO 188 DEL 16/12/2026 Basato su Ordini cliente 260617 AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO"
     },
     {
-        "N. Ordine":  "260333",
-        "Data":  "15/12/2026",
-        "Cod. Fornitore":  "F051393",
-        "Fornitore":  "ARISTARCO S.P.A.",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "1015.040000",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260332",
         "Data":  "15/12/2026",
         "Cod. Fornitore":  "F001602",
@@ -90,22 +81,13 @@
         "Note":  "Basato su Ordini cliente 260608. 260609. 260612."
     },
     {
-        "N. Ordine":  "260331",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F000821",
-        "Fornitore":  "IFI Spa",
-        "Data Consegna":  "12/01/2027",
-        "Importo":  "3253.260000",
-        "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
-    },
-    {
-        "N. Ordine":  "260330",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "257.300000",
-        "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
+        "N. Ordine":  "260333",
+        "Data":  "15/12/2026",
+        "Cod. Fornitore":  "F051393",
+        "Fornitore":  "ARISTARCO S.P.A.",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "1015.040000",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260335",
@@ -117,6 +99,24 @@
         "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
     },
     {
+        "N. Ordine":  "260330",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "257.300000",
+        "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
+    },
+    {
+        "N. Ordine":  "260331",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F000821",
+        "Fornitore":  "IFI Spa",
+        "Data Consegna":  "12/01/2027",
+        "Importo":  "3253.260000",
+        "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
+    },
+    {
         "N. Ordine":  "260343",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F000162",
@@ -124,15 +124,6 @@
         "Data Consegna":  "14/12/2026",
         "Importo":  "79.780000",
         "Note":  "ORDINE WEB SLAYER N. 44019: GAZANEO"
-    },
-    {
-        "N. Ordine":  "260334",
-        "Data":  "07/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "08/02/2027",
-        "Importo":  "7963.260000",
-        "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
         "N. Ordine":  "260339",
@@ -144,13 +135,13 @@
         "Note":  "CONFERMA ACCIAIO T\u0026D 3794 DEL 14/12/2026 RIF. RSA CHIARELLI - DM1120 IN PIU\u0027 RISPETTO ALL\u0027ORDINE CLIENTE, DA CHIARIRE. Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
-        "N. Ordine":  "260328",
-        "Data":  "04/12/2026",
-        "Cod. Fornitore":  "F000162",
-        "Fornitore":  "SLAYER BLADES SRL",
-        "Data Consegna":  "04/12/2026",
-        "Importo":  "141.240000",
-        "Note":  "ORDINE WEB SLAYER N. 43834"
+        "N. Ordine":  "260334",
+        "Data":  "07/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "08/02/2027",
+        "Importo":  "7963.260000",
+        "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
         "N. Ordine":  "260327",
@@ -160,6 +151,15 @@
         "Data Consegna":  "04/12/2026",
         "Importo":  "326.590000",
         "Note":  ""
+    },
+    {
+        "N. Ordine":  "260328",
+        "Data":  "04/12/2026",
+        "Cod. Fornitore":  "F000162",
+        "Fornitore":  "SLAYER BLADES SRL",
+        "Data Consegna":  "04/12/2026",
+        "Importo":  "141.240000",
+        "Note":  "ORDINE WEB SLAYER N. 43834"
     },
     {
         "N. Ordine":  "260323",
@@ -207,15 +207,6 @@
         "Note":  "CORRADO MICHELA Basato su Ordini cliente 260560."
     },
     {
-        "N. Ordine":  "260303",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "17/11/2026",
-        "Importo":  "1659.200000",
-        "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
-    },
-    {
         "N. Ordine":  "260298",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F051522",
@@ -223,6 +214,15 @@
         "Data Consegna":  "17/12/2026",
         "Importo":  "5022.800000",
         "Note":  "AI CARCONI Basato su Ordini cliente 260541."
+    },
+    {
+        "N. Ordine":  "260303",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "17/11/2026",
+        "Importo":  "1659.200000",
+        "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
     },
     {
         "N. Ordine":  "260317",
