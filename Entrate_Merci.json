@@ -1,5 +1,21 @@
 [
     {
+        "N. DDT":  "260302",
+        "Data":  "22/12/2026",
+        "Cod. Fornitore":  "F050748",
+        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
+        "Importo":  "132.860000",
+        "Note":  "MAGAZZINO - DDT SENZA ORDINE D\u0027ACQUISTO - ORDINE FORNITORE 3858 - RIGHE DA FATTURA 2183"
+    },
+    {
+        "N. DDT":  "260301",
+        "Data":  "22/12/2026",
+        "Cod. Fornitore":  "F050748",
+        "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
+        "Importo":  "5181.460000",
+        "Note":  "AI CARCONI / ALBANESE. RIGHE DA FATTURA 2183. Basato su Ordini d\u0027acquisto 260317. 260315."
+    },
+    {
         "N. DDT":  "260300",
         "Data":  "16/12/2026",
         "Cod. Fornitore":  "F000894",
