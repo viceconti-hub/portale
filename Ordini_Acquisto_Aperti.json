@@ -9,15 +9,6 @@
         "Note":  "GRUPPO STAMPANTE SUPERIORE FUJITSU FILM 3000 (X MACH 5000 E MACH 120)"
     },
     {
-        "N. Ordine":  "260345",
-        "Data":  "18/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Data Consegna":  "18/12/2026",
-        "Importo":  "143.640000",
-        "Note":  "SPESE DI SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA, GRAZIE"
-    },
-    {
         "N. Ordine":  "260346",
         "Data":  "18/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -27,13 +18,22 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260341",
+        "N. Ordine":  "260345",
+        "Data":  "18/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Data Consegna":  "18/12/2026",
+        "Importo":  "143.640000",
+        "Note":  "SPESE DI SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA, GRAZIE"
+    },
+    {
+        "N. Ordine":  "260344",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000102",
         "Fornitore":  "REPA ITALIA SRL",
         "Data Consegna":  "17/12/2026",
-        "Importo":  "62.650000",
-        "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. Basato su Ordini cliente 260620."
+        "Importo":  "449.500000",
+        "Note":  ""
     },
     {
         "N. Ordine":  "260342",
@@ -45,13 +45,13 @@
         "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
     },
     {
-        "N. Ordine":  "260344",
+        "N. Ordine":  "260341",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000102",
         "Fornitore":  "REPA ITALIA SRL",
         "Data Consegna":  "17/12/2026",
-        "Importo":  "449.500000",
-        "Note":  ""
+        "Importo":  "62.650000",
+        "Note":  "SPEDIZIONE A VOSTRO CARICO CON ADDEBITO IN FATTURA. Basato su Ordini cliente 260620."
     },
     {
         "N. Ordine":  "260338",
@@ -90,15 +90,6 @@
         "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
     },
     {
-        "N. Ordine":  "260330",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "257.300000",
-        "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
-    },
-    {
         "N. Ordine":  "260331",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F000821",
@@ -106,6 +97,15 @@
         "Data Consegna":  "12/01/2027",
         "Importo":  "3253.260000",
         "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
+    },
+    {
+        "N. Ordine":  "260330",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "257.300000",
+        "Note":  "Guarnizione porta forno QUBI6 DL e NASELLO CHIUSURA PORTA"
     },
     {
         "N. Ordine":  "260334",
@@ -171,15 +171,6 @@
         "Note":  "CORRADO MICHELA Basato su Ordini cliente 260560."
     },
     {
-        "N. Ordine":  "260298",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "5022.800000",
-        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
-    },
-    {
         "N. Ordine":  "260303",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F051522",
@@ -187,6 +178,15 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "1659.200000",
         "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
+    },
+    {
+        "N. Ordine":  "260298",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "5022.800000",
+        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
     },
     {
         "N. Ordine":  "240531",
