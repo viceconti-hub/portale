@@ -190,21 +190,5 @@
         "Fornitore":  "FIMAR s.p.a.",
         "Importo":  "287.480000",
         "Note":  "Basato su Ordini cliente 260409. 260564. 260568. Basato su Ordini d\u0027acquisto 260307."
-    },
-    {
-        "N. DDT":  "260274",
-        "Data":  "24/11/2026",
-        "Cod. Fornitore":  "F000146",
-        "Fornitore":  "NUOVA RICAMBI srl",
-        "Importo":  "152.980000",
-        "Note":  "Basato su Ordini d\u0027acquisto 260300."
-    },
-    {
-        "N. DDT":  "260270",
-        "Data":  "24/11/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Importo":  "838.030000",
-        "Note":  "Basato su Ordini d\u0027acquisto 260313. Conf. REPA 04 220926."
     }
 ]
