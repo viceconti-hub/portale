@@ -81,6 +81,15 @@
         "Note":  ""
     },
     {
+        "N. Ordine":  "260335",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051503",
+        "Fornitore":  "FAMA INDUSTRIE SRL",
+        "Data Consegna":  "29/12/2026",
+        "Importo":  "117.120000",
+        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
+    },
+    {
         "N. Ordine":  "260330",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F051522",
@@ -97,15 +106,6 @@
         "Data Consegna":  "12/01/2027",
         "Importo":  "3253.260000",
         "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
-    },
-    {
-        "N. Ordine":  "260335",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051503",
-        "Fornitore":  "FAMA INDUSTRIE SRL",
-        "Data Consegna":  "29/12/2026",
-        "Importo":  "117.120000",
-        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
     },
     {
         "N. Ordine":  "260334",
