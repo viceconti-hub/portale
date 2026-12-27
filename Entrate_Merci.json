@@ -158,21 +158,5 @@
         "Fornitore":  "LA MITO srl KLIMAITALIA",
         "Importo":  "36.600000",
         "Note":  "DDT SENZA ORDINE D\u0027ACQUISTO - FATTURA 12725/2026"
-    },
-    {
-        "N. DDT":  "260281",
-        "Data":  "27/11/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Importo":  "1707.320000",
-        "Note":  "VAPOUR INTERNATIONAL Basato su Ordini cliente 260567. Basato su Ordini d\u0027acquisto 260308."
-    },
-    {
-        "N. DDT":  "260278",
-        "Data":  "27/11/2026",
-        "Cod. Fornitore":  "F051055",
-        "Fornitore":  "ARRIS CATERING EQUIPMENT SRL",
-        "Importo":  "3544.220000",
-        "Note":  "CAMPOLEROSE Basato su Ordini cliente 260489. Basato su Ordini d\u0027acquisto 260279."
     }
 ]
