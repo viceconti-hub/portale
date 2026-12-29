@@ -8,6 +8,14 @@
         "Note":  "GALLO FORCELLO 2 s.r.l. Basato su Ordini cliente 260629. Basato su Ordini d\u0027acquisto 260347."
     },
     {
+        "N. DDT":  "260308",
+        "Data":  "22/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "85.620000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260349. Conf. REPA 04 237930."
+    },
+    {
         "N. DDT":  "260302",
         "Data":  "22/12/2026",
         "Cod. Fornitore":  "F050748",
@@ -22,6 +30,38 @@
         "Fornitore":  "ACCIAIO T. \u0026 D. SRL",
         "Importo":  "5181.460000",
         "Note":  "AI CARCONI / ALBANESE. RIGHE DA FATTURA 2183. Basato su Ordini d\u0027acquisto 260317. 260315."
+    },
+    {
+        "N. DDT":  "260307",
+        "Data":  "18/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "271.470000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260346. Conf. REPA 04 236488."
+    },
+    {
+        "N. DDT":  "260306",
+        "Data":  "18/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "143.640000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260345. Conf. REPA 04 236435."
+    },
+    {
+        "N. DDT":  "260305",
+        "Data":  "17/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "62.650000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260341. Conf. REPA 04 235711."
+    },
+    {
+        "N. DDT":  "260304",
+        "Data":  "17/12/2026",
+        "Cod. Fornitore":  "F000102",
+        "Fornitore":  "REPA ITALIA SRL",
+        "Importo":  "337.760000",
+        "Note":  "Basato su Ordini d\u0027acquisto 260344. Conf. REPA 04 236055."
     },
     {
         "N. DDT":  "260300",
