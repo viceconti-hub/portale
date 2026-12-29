@@ -45,15 +45,6 @@
         "Note":  ""
     },
     {
-        "N. Ordine":  "260342",
-        "Data":  "17/12/2026",
-        "Cod. Fornitore":  "F000906",
-        "Fornitore":  "FRIULINOX ALI GROUP S.R.L.",
-        "Data Consegna":  "15/01/2027",
-        "Importo":  "4948.320000",
-        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
-    },
-    {
         "N. Ordine":  "260344",
         "Data":  "17/12/2026",
         "Cod. Fornitore":  "F000102",
@@ -61,6 +52,15 @@
         "Data Consegna":  "17/12/2026",
         "Importo":  "449.500000",
         "Note":  ""
+    },
+    {
+        "N. Ordine":  "260342",
+        "Data":  "17/12/2026",
+        "Cod. Fornitore":  "F000906",
+        "Fornitore":  "FRIULINOX ALI GROUP S.R.L.",
+        "Data Consegna":  "15/01/2027",
+        "Importo":  "4948.320000",
+        "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA Basato su Ordini cliente 260623 TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA"
     },
     {
         "N. Ordine":  "260338",
@@ -72,15 +72,6 @@
         "Note":  "TUBAZIONE FLANGIATA 600X600: CURVA 90° E TERMINALE A BECCO - CONFERMA ZINCO 188 DEL 16/12/2026 Basato su Ordini cliente 260617 AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO"
     },
     {
-        "N. Ordine":  "260332",
-        "Data":  "15/12/2026",
-        "Cod. Fornitore":  "F001602",
-        "Fornitore":  "MORINI s.r.l.",
-        "Data Consegna":  "14/12/2026",
-        "Importo":  "634.550000",
-        "Note":  "Basato su Ordini cliente 260608. 260609. 260612."
-    },
-    {
         "N. Ordine":  "260333",
         "Data":  "15/12/2026",
         "Cod. Fornitore":  "F051393",
@@ -88,6 +79,15 @@
         "Data Consegna":  "17/12/2026",
         "Importo":  "1015.040000",
         "Note":  ""
+    },
+    {
+        "N. Ordine":  "260332",
+        "Data":  "15/12/2026",
+        "Cod. Fornitore":  "F001602",
+        "Fornitore":  "MORINI s.r.l.",
+        "Data Consegna":  "14/12/2026",
+        "Importo":  "634.550000",
+        "Note":  "Basato su Ordini cliente 260608. 260609. 260612."
     },
     {
         "N. Ordine":  "260330",
@@ -180,15 +180,6 @@
         "Note":  "CORRADO MICHELA Basato su Ordini cliente 260560."
     },
     {
-        "N. Ordine":  "260298",
-        "Data":  "17/11/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "5022.800000",
-        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
-    },
-    {
         "N. Ordine":  "260303",
         "Data":  "17/11/2026",
         "Cod. Fornitore":  "F051522",
@@ -196,6 +187,15 @@
         "Data Consegna":  "17/11/2026",
         "Importo":  "1659.200000",
         "Note":  "LA PASTAFROLLA SRL Basato su Ordini cliente 260561"
+    },
+    {
+        "N. Ordine":  "260298",
+        "Data":  "17/11/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "17/12/2026",
+        "Importo":  "5022.800000",
+        "Note":  "AI CARCONI Basato su Ordini cliente 260541."
     },
     {
         "N. Ordine":  "240531",
