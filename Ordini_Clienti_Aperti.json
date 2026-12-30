@@ -10,26 +10,6 @@
         "Note":  "Basato su Offerte di vendita 260670."
     },
     {
-        "N. Ordine":  "260644",
-        "Data":  "27/12/2026",
-        "Cod. Cliente":  "CO53033",
-        "Cliente":  "VLADIMIR TODERICI",
-        "Data Consegna":  "27/12/2026",
-        "Importo":  "147.860000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "Pastiglia anticalcare per iCombi Pro, iCombi Classic e SelfCookingCenter con Efficient CareControl(CONF. BLU 100+50 PZ)"
-    },
-    {
-        "N. Ordine":  "260638",
-        "Data":  "23/12/2026",
-        "Cod. Cliente":  "C000320",
-        "Cliente":  "DA SPECIFICARE",
-        "Data Consegna":  "23/12/2026",
-        "Importo":  "18.300000",
-        "Agente":  "VENDITA HOTELLERIE",
-        "Note":  "COLTELLO"
-    },
-    {
         "N. Ordine":  "260639",
         "Data":  "23/12/2026",
         "Cod. Cliente":  "C001059",
@@ -46,7 +26,7 @@
         "Cliente":  "G. E. F.LLI FIORETTI SRL",
         "Data Consegna":  "10/02/2027",
         "Importo":  "31720.000000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "PROGETTAZIONE",
         "Note":  ""
     },
     {
