@@ -45,6 +45,24 @@
         "Note":  "Basato su Ordini cliente 260653 FARINA IVAN"
     },
     {
+        "N. Ordine":  "260358",
+        "Data":  "30/12/2026",
+        "Cod. Fornitore":  "F000894",
+        "Fornitore":  "COLD LINE srl",
+        "Data Consegna":  "08/02/2027",
+        "Importo":  "7963.260000",
+        "Note":  "RSA LAURIA Basato su Ordini cliente 260628 G. E. F.LLI FIORETTI SRL"
+    },
+    {
+        "N. Ordine":  "260359",
+        "Data":  "30/12/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "01/02/2027",
+        "Importo":  "7749.510000",
+        "Note":  "RSA LAURIA Basato su Ordini cliente 260628 G. E. F.LLI FIORETTI SRL"
+    },
+    {
         "N. Ordine":  "260352",
         "Data":  "28/12/2026",
         "Cod. Fornitore":  "F000821",
@@ -135,6 +153,15 @@
         "Note":  ""
     },
     {
+        "N. Ordine":  "260335",
+        "Data":  "14/12/2026",
+        "Cod. Fornitore":  "F051503",
+        "Fornitore":  "FAMA INDUSTRIE SRL",
+        "Data Consegna":  "29/12/2026",
+        "Importo":  "117.120000",
+        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
+    },
+    {
         "N. Ordine":  "260330",
         "Data":  "14/12/2026",
         "Cod. Fornitore":  "F051522",
@@ -153,15 +180,6 @@
         "Note":  "PINZA REGGIVETRO INOX - CONFERMA IFI 26009458/REV 001 RIF. BELLAVISTA Basato su Ordini cliente 260601."
     },
     {
-        "N. Ordine":  "260335",
-        "Data":  "14/12/2026",
-        "Cod. Fornitore":  "F051503",
-        "Fornitore":  "FAMA INDUSTRIE SRL",
-        "Data Consegna":  "29/12/2026",
-        "Importo":  "117.120000",
-        "Note":  "RIF. MADI RICAMBIO - OFFERTA FAMA 2026-OFC-0002699 DEL 09/12/2026 - BONIFICO ANTICIPATO 14/12/2026"
-    },
-    {
         "N. Ordine":  "260351",
         "Data":  "13/12/2026",
         "Cod. Fornitore":  "F001564",
@@ -169,15 +187,6 @@
         "Data Consegna":  "04/02/2027",
         "Importo":  "6388.740000",
         "Note":  "Basato su Offerte di vendita 260582. 260583. Basato su Ordini cliente 260606 GASTRONOMIA GRIGLIERIA TAKE AWAY DE DIEGO DI LUISINA TERESA CAMPAGNA"
-    },
-    {
-        "N. Ordine":  "260334",
-        "Data":  "07/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Data Consegna":  "08/02/2027",
-        "Importo":  "7963.260000",
-        "Note":  "Basato su Offerte di vendita 260602. Basato su Ordini cliente 260597 G.E. F.LLI FIORETTI SRL"
     },
     {
         "N. Ordine":  "260327",
