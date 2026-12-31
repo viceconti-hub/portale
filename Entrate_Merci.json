@@ -182,21 +182,5 @@
         "Fornitore":  "DE LUCA SRL",
         "Importo":  "1683.720000",
         "Note":  "Basato su Ordini cliente 260579. 260580. Basato su Ordini d\u0027acquisto 260322."
-    },
-    {
-        "N. DDT":  "260290",
-        "Data":  "01/12/2026",
-        "Cod. Fornitore":  "F000894",
-        "Fornitore":  "COLD LINE srl",
-        "Importo":  "245.220000",
-        "Note":  "COPPIA GUIDE E GRIGLIE PER TAVOLI COLDLINE Basato su Ordini d\u0027acquisto 260306."
-    },
-    {
-        "N. DDT":  "260286",
-        "Data":  "01/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Importo":  "385.010000",
-        "Note":  "Basato su Ordini d\u0027acquisto 260319. Conf. REPA 04 224690."
     }
 ]
