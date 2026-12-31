@@ -40,34 +40,14 @@
         "Note":  "Coppia guide tipo C 505 mm per griglie 53x53 - GN1/1 -43x53 + GRIGLIA PLASTIFICATA GN 1/1 (325×530 mm) + Pala pizza allum.anodizzato forata rettang. 41x 41 cm manico 1.20  mt"
     },
     {
-        "N. Ordine":  "260622",
-        "Data":  "17/12/2026",
-        "Cod. Cliente":  "CO52631",
-        "Cliente":  "ALPACA SRL",
-        "Data Consegna":  "17/12/2026",
-        "Importo":  "203.350000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  "GUARNIZIONE PORTA SCC 101, ICOMBI 10 GN 1/1"
-    },
-    {
         "N. Ordine":  "260623",
         "Data":  "17/12/2026",
         "Cod. Cliente":  "C001084",
         "Cliente":  "TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA",
         "Data Consegna":  "15/01/2027",
         "Importo":  "9150.000000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "ARMADIO DI STAGIONATURA FRIULINOX AROMA"
-    },
-    {
-        "N. Ordine":  "260620",
-        "Data":  "16/12/2026",
-        "Cod. Cliente":  "CO53029",
-        "Cliente":  "SOC. S.G.P. SNC DI SERGIO E SIMONA PIGA",
-        "Data Consegna":  "16/12/2026",
-        "Importo":  "102.090000",
-        "Agente":  "VENDITA RICAMBI",
-        "Note":  "GUARNIZIONE PORTA SCC, CM 61 DAL 04/2004 IL CODICE UNIVOCO SDI PER LA FATTURA È T04ZHR3 ( IL SECONDO CARATTERE È UNO ZERO)"
     },
     {
         "N. Ordine":  "260608",
@@ -86,7 +66,7 @@
         "Cliente":  "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO",
         "Data Consegna":  "16/12/2026",
         "Importo":  "0.000000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA RICAMBI",
         "Note":  "RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND A90/1T MATRICOLA 042607163 (SCHEDA 635) - CONFERMA COLDLINE 26/21827"
     },
     {
@@ -170,33 +150,13 @@
         "Note":  "PERMUTA TAVOLO ARMADIATO Basato su Offerte di vendita 260554."
     },
     {
-        "N. Ordine":  "260558",
-        "Data":  "16/11/2026",
-        "Cod. Cliente":  "C050893",
-        "Cliente":  "DE LUCA LUIGI",
-        "Data Consegna":  "23/11/2026",
-        "Importo":  "463.600000",
-        "Agente":  "VENDITA ATTREZZATURE",
-        "Note":  "AFFETTATRICE A GRAVITA\u0027 MOD.TGL 250, LAMA 250 MM, DIMENSIONE PIATTO 225x225 mm, AFFILATOIO FISSO, REG.SPESS. 0-15mm,TAGLIO EFFETTIVO 240x155mm,420x542x350MM,154w,230V,CE DOMESTICO"
-    },
-    {
-        "N. Ordine":  "260552",
-        "Data":  "11/11/2026",
-        "Cod. Cliente":  "C000981",
-        "Cliente":  "BAR RISTORANTE FREEDOM ROSSINO S.R.L.S.",
-        "Data Consegna":  "11/11/2026",
-        "Importo":  "24.400000",
-        "Agente":  "-Nessun addetto vendite-",
-        "Note":  ""
-    },
-    {
         "N. Ordine":  "260542",
         "Data":  "05/11/2026",
         "Cod. Cliente":  "CO52615",
         "Cliente":  "M\u0026M SRL",
         "Data Consegna":  "05/11/2026",
         "Importo":  "38.450000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA DETERSIVI",
         "Note":  "KAP-TECNET MOVE GREASY KG 5 PER FORNI E GRILL"
     },
     {
@@ -216,7 +176,7 @@
         "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
         "Data Consegna":  "02/11/2026",
         "Importo":  "1855.280000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA ACCESSORI",
         "Note":  "PLENUM INOX CAPPA 2000X2800 - FATTURA ZINCO 2026 1535/A"
     },
     {
@@ -226,7 +186,7 @@
         "Cliente":  "AGRITURISMO MASSERIA CAMPOLEROSE di TEDESCO ANTONIO",
         "Data Consegna":  "02/10/2026",
         "Importo":  "485.930000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA ACCESSORI",
         "Note":  "CANALE ZINCATO 600X600 FLANGIATO - FATTURA ZINCO 2026 1272/A"
     },
     {
@@ -236,7 +196,7 @@
         "Cliente":  "FORASTIERO FRANCESCO",
         "Data Consegna":  "18/09/2026",
         "Importo":  "52.090000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA RICAMBI",
         "Note":  ""
     },
     {
@@ -246,18 +206,8 @@
         "Cliente":  "RINALDI SRLS",
         "Data Consegna":  "09/09/2026",
         "Importo":  "0.000000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "CAPPA A PARETE SNACK SENZA MOTORE COMPLETA DI FILTRI A LABIRINTO PROF.900 3 FILTRI 50X50 CM CAPPA GIA\u0027 FATTURATA ORDINE SOLO PER CONSEGNA"
-    },
-    {
-        "N. Ordine":  "260434",
-        "Data":  "05/09/2026",
-        "Cod. Cliente":  "CO52988",
-        "Cliente":  "PUGLIESE MATTIA",
-        "Data Consegna":  "05/09/2026",
-        "Importo":  "11468.000000",
-        "Agente":  "PROGETTAZIONE",
-        "Note":  "ATTREZZATURE PIZZERIA Basato su Offerte di vendita 260416. ORDINE AGGIORNATO IL 14/09/2026"
     },
     {
         "N. Ordine":  "260431",
@@ -266,7 +216,7 @@
         "Cliente":  "CANTISANI MIMMA",
         "Data Consegna":  "04/09/2026",
         "Importo":  "34.700000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA HOTELLERIE",
         "Note":  "PIATTO PIANO ø 28 CM COLLEZIONE TREE DIGITAL PRINT SATURNIA (IMB.6 PEZZI)"
     },
     {
@@ -286,7 +236,7 @@
         "Cliente":  "OLIVIERI AGOSTINO",
         "Data Consegna":  "24/08/2026",
         "Importo":  "61.000000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA HOTELLERIE",
         "Note":  "TAGLIERE 70X40X2 Basato su Offerte di vendita 260363."
     },
     {
@@ -306,7 +256,7 @@
         "Cliente":  "M\u0026M SRL",
         "Data Consegna":  "19/08/2026",
         "Importo":  "181.170000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA ACCESSORI",
         "Note":  ""
     },
     {
@@ -336,7 +286,7 @@
         "Cliente":  "COZZI ROSA",
         "Data Consegna":  "08/07/2026",
         "Importo":  "33.430000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA HOTELLERIE",
         "Note":  ""
     },
     {
@@ -356,7 +306,7 @@
         "Cliente":  "BAR MILLE VOGLIE DI D\u0027ANDREA SALVATORE ANDREA",
         "Data Consegna":  "15/06/2026",
         "Importo":  "624.550000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA HOTELLERIE",
         "Note":  "Riempi Bigne\u0027 Inox Basato su Offerte di vendita 260111."
     },
     {
@@ -366,7 +316,7 @@
         "Cliente":  "FIMAPA S.r.l.",
         "Data Consegna":  "08/06/2026",
         "Importo":  "239.550000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA RICAMBI",
         "Note":  "LAMA AFFETTATTRICE"
     },
     {
@@ -376,7 +326,7 @@
         "Cliente":  "LA LUMERA di SANTOIANNI ROSA",
         "Data Consegna":  "29/05/2026",
         "Importo":  "150.060000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA RICAMBI",
         "Note":  "Guarnizione magnetica P.1500 D7 436×656 mm GN 710"
     },
     {
@@ -386,7 +336,7 @@
         "Cliente":  "DA SPECIFICARE",
         "Data Consegna":  "20/05/2026",
         "Importo":  "38.020000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA HOTELLERIE",
         "Note":  ""
     },
     {
@@ -396,7 +346,7 @@
         "Cliente":  "CHALET BOSCO DIFESA di GIOIA NATALE",
         "Data Consegna":  "13/05/2026",
         "Importo":  "1500.000000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA ATTREZZATURE",
         "Note":  "IMPASTATRICE Basato su Offerte di vendita 260124. APPLICATO SCONTO ULTERIORE COMUNICATO TELEFONICAMENTE"
     },
     {
@@ -416,7 +366,7 @@
         "Cliente":  "MASTROIANNI SABRINA",
         "Data Consegna":  "27/04/2026",
         "Importo":  "56.510000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA HOTELLERIE",
         "Note":  ""
     },
     {
@@ -426,7 +376,7 @@
         "Cliente":  "RISTORANTE PIZZERIA PICCOLO MONDO",
         "Data Consegna":  "10/01/2026",
         "Importo":  "183.000000",
-        "Agente":  "-Nessun addetto vendite-",
+        "Agente":  "VENDITA ACCESSORI",
         "Note":  "GRIGLIE COLDLINE GN 2/1"
     },
     {
