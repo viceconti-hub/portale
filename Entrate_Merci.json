@@ -150,37 +150,5 @@
         "Fornitore":  "ARISTARCO S.P.A.",
         "Importo":  "983.320000",
         "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI Basato su Ordini d\u0027acquisto 260320."
-    },
-    {
-        "N. DDT":  "260294",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000826",
-        "Fornitore":  "FIMAR s.p.a.",
-        "Importo":  "872.910000",
-        "Note":  "ALBANESE DOMENICO Basato su Ordini cliente 260574. Basato su Ordini d\u0027acquisto 260314."
-    },
-    {
-        "N. DDT":  "260288",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Importo":  "793.680000",
-        "Note":  "Basato su Ordini d\u0027acquisto 260323. Conf. REPA 04 226487."
-    },
-    {
-        "N. DDT":  "260287",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000102",
-        "Fornitore":  "REPA ITALIA SRL",
-        "Importo":  "526.610000",
-        "Note":  "Basato su Ordini d\u0027acquisto 260321. Conf. REPA 04 225694."
-    },
-    {
-        "N. DDT":  "260279",
-        "Data":  "02/12/2026",
-        "Cod. Fornitore":  "F000027",
-        "Fornitore":  "DE LUCA SRL",
-        "Importo":  "1683.720000",
-        "Note":  "Basato su Ordini cliente 260579. 260580. Basato su Ordini d\u0027acquisto 260322."
     }
 ]
