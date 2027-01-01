@@ -27,6 +27,15 @@
         "Note":  "GASTRONOMIA DE DIEGO Basato su Ordini cliente 260606."
     },
     {
+        "N. Ordine":  "260359",
+        "Data":  "30/12/2026",
+        "Cod. Fornitore":  "F051522",
+        "Fornitore":  "MODULAR PROFESSIONAL srl",
+        "Data Consegna":  "01/02/2027",
+        "Importo":  "7749.510000",
+        "Note":  "RSA LAURIA Basato su Ordini cliente 260628 G. E. F.LLI FIORETTI SRL"
+    },
+    {
         "N. Ordine":  "260356",
         "Data":  "30/12/2026",
         "Cod. Fornitore":  "F000894",
@@ -51,15 +60,6 @@
         "Fornitore":  "COLD LINE srl",
         "Data Consegna":  "08/02/2027",
         "Importo":  "7963.260000",
-        "Note":  "RSA LAURIA Basato su Ordini cliente 260628 G. E. F.LLI FIORETTI SRL"
-    },
-    {
-        "N. Ordine":  "260359",
-        "Data":  "30/12/2026",
-        "Cod. Fornitore":  "F051522",
-        "Fornitore":  "MODULAR PROFESSIONAL srl",
-        "Data Consegna":  "01/02/2027",
-        "Importo":  "7749.510000",
         "Note":  "RSA LAURIA Basato su Ordini cliente 260628 G. E. F.LLI FIORETTI SRL"
     },
     {
