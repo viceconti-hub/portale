@@ -126,29 +126,5 @@
         "Fornitore":  "COLD LINE srl",
         "Importo":  "4320.370000",
         "Note":  "LA PASTAFROLLA srl Basato su Ordini cliente 260561 Basato su Ordini d\u0027acquisto 260302."
-    },
-    {
-        "N. DDT":  "260296",
-        "Data":  "03/12/2026",
-        "Cod. Fornitore":  "F050733",
-        "Fornitore":  "IDEA S.R.L.",
-        "Importo":  "324.520000",
-        "Note":  "Basato su Ordini cliente 260558. Basato su Ordini d\u0027acquisto 260316."
-    },
-    {
-        "N. DDT":  "260293",
-        "Data":  "03/12/2026",
-        "Cod. Fornitore":  "F000216",
-        "Fornitore":  "A.T.A. SRL",
-        "Importo":  "61.500000",
-        "Note":  "RIF. SIRTAKI - RICAMBI CUOCIPASTA GAS SERIE 900 MONOVASCA 40 LT (VS DDT 871/I DEL 30.03.2017). PAGAMENTO ANTICIPATO, PORTO ASSEGNATO, CONSEGNA SETT. 51/2026 Basato su Ordini d\u0027acquisto 260324."
-    },
-    {
-        "N. DDT":  "260289",
-        "Data":  "03/12/2026",
-        "Cod. Fornitore":  "F051393",
-        "Fornitore":  "ARISTARCO S.P.A.",
-        "Importo":  "983.320000",
-        "Note":  "DETERGENTE E BRILLANTANTE ACQUE DURE: PRIMO ORDINE PER PROVA SU CLIENTI Basato su Ordini d\u0027acquisto 260320."
     }
 ]
